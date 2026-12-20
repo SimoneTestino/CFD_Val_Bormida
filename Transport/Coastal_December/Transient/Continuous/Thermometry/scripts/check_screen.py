@@ -43,7 +43,7 @@ def validate(r, n, mean):
 def weather(model, t, kind):
     x = model[stamp(t)]
     y = model[stamp(t + 1)]
-    if x["init"] != y["init"] and kind == "same_cycle":
+    if kind == "same_cycle" and x["init"] != y["init"]:
         return None
 
     def value(k):
@@ -70,7 +70,7 @@ def stamp(i):
     return (BASE + i * ONE).isoformat() + "Z"
 
 
-def replay(data, field):
+def replay(data, field, alternative=None):
     hours = data["hourly_classes"]
     model = field["hours"]
     ensure(
@@ -119,12 +119,25 @@ def replay(data, field):
             ],
             "Weather cycles",
         )
-        for kind in ("hour", "start", "end", "nearest", "same_cycle"):
-            sample = {i: s for i in ids if (s := weather(model, i, kind)) is not None}
-            r = target["comparisons"][kind]
+        modes = ("hour", "start", "end", "nearest")
+        if alternative is None:
+            modes += ("same_cycle",)
+            series, summaries = model, target["comparisons"]
+        else:
+            series, summaries = alternative["hours"], alternative["comparisons"][name]
+            ensure(
+                set(series) == set(model) and set(summaries) == set(modes),
+                "Other field coverage",
+            )
+        for kind in modes:
+            sample = {i: s for i in ids if (s := weather(series, i, kind)) is not None}
+            r = summaries[kind]
             ensure(len(sample) == r["eligible"] > 0, "Cycle subset")
             for key in (*SITES, "both", "ferrania"):
                 summary = r["thermometers"][key] if key in SITES else r[key]["errors"]
+                ref = target["comparisons"][kind]
+                other = ref["thermometers"][key] if key in SITES else ref[key]["errors"]
+                ensure(summary["observed"] == other["observed"], "Station reference")
                 validate(
                     summary,
                     len(sample),

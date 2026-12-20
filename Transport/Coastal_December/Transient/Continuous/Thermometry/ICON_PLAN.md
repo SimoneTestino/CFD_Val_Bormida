@@ -1,0 +1,7 @@
+# Second screen-temperature check
+
+The WRF results and observed classes in the [thermometer report](README.md) are known. Compare a separate ICON-2I archive with those **same** observations to test whether assigning a different weather source alone resolves the missing contrasts. Use the fixed temperature_2m fields from the multi-day Open-Meteo archive. This is a diagnostic of a possible input. The original plume calculation did not use this ICON temperature instead of WRF.
+
+Use exactly the same 224 endpoint times, the four SIRA coordinates, mean of consecutive endpoints and hit table definitions. Interpolate bilinearly in ICON’s regular longitude–latitude grid, also taking the nearest grid coordinate. Confirm all four static HSURF neighbourhoods are land. Report the nearest model ground and distance. Keep all WRF hour choices except the cycle restriction, since the archive chunk identifier does not specify the forecast cycle. Preserve digests, record coverage and report missing hours rather than infilling. No blending, elevation adjustment or learned model.
+
+Primary questions are whether the three lower stations are all too warm in the 31 matched hours with a windy pass and whether the model recognises the 17 six-day events without adding positive contrasts in other hours. Repeat on the same later 72 hours with the same four sampling rules. Contrast signs are evaluated against the thermometers. Only then count concurrent Mazzucca calms. This follow-up does not justify changing the foreground wind or its hourly transport fields.

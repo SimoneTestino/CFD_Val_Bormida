@@ -4,6 +4,8 @@ The WRF weather input already contains a large temperature error in three spells
 
 These are temperature checks on the weather driving the calculation. The thermometer at Cairo is separate from the Mazzucca anemometer. The local solver transports potential temperature and responds to heat exchange. Its lowest grid layer and WRF's diagnostic two-metre temperature are different quantities.
 
+The [independent ICON-2I temperature comparison](ICON_RESULTS.md) uses the same hours and sites. It recovers 16 of the first 17 warm upland hours but misses all ten in a later window, where the mean signed contrast error is just +0.02 °C.
+
 ## The same 31 hours
 
 Use the [three observed periods](../COINCIDENCE_RESULTS.md) on 5–8 December 2026 UTC, irrespective of how either model performed. The columns in degrees Celsius are paired means and mean signed model error. Heights are metres above sea level.
