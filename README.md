@@ -14,6 +14,8 @@ Bragno is closer to Ferrania. Yet in the [two twelve-hour experiments](Transport
 
 Wind speed matters most here when ventilation is weak. Across six days, the reconstruction using earlier local observations detects just [**one of 68 calm hours at Mazzucca**](Transport/Coastal_December/Transient/Continuous/Mazzucca/), where readings were withheld. Its absolute speed error sums to **52%** of the observed speed sum. The experiment can test transport sensitivity. Estimating future annual concentrations or health effects would require additional evidence.
 
+**What can we conclude?** In [31 of the calm hours on 5–8 December](Transport/Coastal_December/Transient/Continuous/COINCIDENCE_RESULTS.md) a windy pass and a sheltered valley floor coexisted. Neither reconstruction recognised those 31 calms. The [four-thermometer comparison](Transport/Coastal_December/Transient/Continuous/Thermometry/ICON_RESULTS.md) also finds that a small mean temperature error can hide missed events. The simulations show how the order of the sites can change with the weather and the period being averaged. They cannot establish a year-round ranking, a future concentration at a station or a health effect.
+
 ## Reproduce the comparisons
 
 Run these two commands from the repository root with Python 3.10 or later. They need only the standard library and work offline.

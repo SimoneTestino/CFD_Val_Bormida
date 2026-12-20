@@ -2,7 +2,7 @@
 
 Can a local calculation driven by regional weather recognise calm near the valley floor? We keep the weather and geometry fixed and run three matched cases on the 250 m grid. In the first, the air responds to temperature differences. In the second, the same heat moves through the domain without affecting momentum. In the third we keep buoyancy and remove the imposed surface heat flux. These comparisons separate two mechanisms within a simplified dry model.
 
-The [experiment](DESIGN.md), [solver checks](SOLVER.md), [evaluation rules](EVALUATION.md), [numerical specification](NUMERICS.md), [scoring procedure](SCORING.md) and [original coastal controls](COASTAL.md) accompany the source. This version records the method and inputs **before accepting a result**. Withhold conclusions about improvement until the nine runs, conservation tests and paired station checks are complete.
+The [experiment](DESIGN.md), [solver checks](SOLVER.md), [evaluation rules](EVALUATION.md), [numerical specification](NUMERICS.md), [scoring procedure](SCORING.md) and [original coastal controls](COASTAL.md) accompany the source. **This experiment closed at the methods stage.** The nine-run comparison was not completed. The archive contains the method, inputs and numerical controls. No partial thermal scores were used in the published wind or plume results. The commands below document how to reproduce the experiment from its inputs.
 
 [Observed winds](data/masts.json) · [Weather receipts](data/forcing.json) · [Temperature check on the driver](../../Continuous/Thermometry/) · [Parent mesh](../)
 
