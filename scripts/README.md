@@ -1,4 +1,14 @@
-# Neutral wind baseline
+# Check the published findings
+
+Run `python3 -B -S scripts/verify_findings.py` from the repository root with Python 3.10 or later. The [entry point](verify_findings.py) reads 17 files and writes the result to standard output. It does not launch a solver or access the network. The optional `--json` output includes a SHA-256 digest for each input.
+
+- [Calms at Mazzucca](../Transport/Coastal_December/Transient/Continuous/Mazzucca/) use the two horizontal velocity components at four cell centres and hourly observations. The audit interpolates the components before computing speed.
+- [Transport and release](../Transport/Coastal_December/Transient/Continuous/CROSS.md) use eight 144-hour records. The checks cover continuity across hours, boundary fluxes, source and carrier identity, the two absolute responses and their difference at each receptor after the first 48 hours.
+- [Traffic](../Observations/Stack_Scenarios/Traffic/) compares annual emitted mass pollutant by pollutant. [Cairo](../Observations/Cairo_Stations/Annual_Context/) compares annual concentrations. Neither conversion estimates individual health risk.
+
+Run `python3 -B -S -m unittest discover -s scripts/tests` to exercise the [fault tests](tests/test_verify_findings.py). They change copies in memory, including units, timestamps and input digests. Agreement with archived results establishes arithmetic consistency. Predictive skill requires comparison with measurements withheld from the model.
+
+## Neutral wind baseline
 
 This baseline reconstructs two source-free neutral wind scenarios over a 30 × 30 km terrain window in the upper Bormida Valley, Italy. It generates OpenFOAM v2512 case dictionaries, runs the installed solvers, extracts native cell velocities, and checks continuity, numerical sensitivity and station sampling. The public baseline contains a small terrain raster, selected observations and numerical reference outputs.
 
@@ -11,7 +21,7 @@ This baseline reconstructs two source-free neutral wind scenarios over a 30 × 3
 | Continue a primary case with tighter pressure controls | [continue_case.sh](continue_case.sh) and [continue_case.py](continue_case.py) |
 | Extract numerical fields and compare station measurements | [analyse.py](analyse.py) and [independent.py](independent.py) |
 
-## Reproduce the baseline
+### Reproduce the baseline
 
 Use Python 3.13 and the versions in `scripts/requirements.txt`. Run these commands from the CFD_Val_Bormida project root:
 
@@ -25,7 +35,7 @@ sqlite3 -header -column wind.sqlite 'select * from station_coverage;'
 
 The offline check verifies the frozen hashes, 720 ARPAL wind observations, 237 independent Arpa Piemonte observations, two clock alignments, terrain extraction, and 1,350 reference model vectors. The SQLite view retains calm winds with missing direction among valid speeds. To fetch current data in a new directory, run `.venv/bin/python scripts/sources.py capture captures/new`. The ARPAL endpoint supplies OPAS station 1043, the Piemonte endpoints use codes 325, 116 and 127, and the Ligurian OMIRL endpoint supplies network short codes, station IDs, locations and reported timestamps. Current service windows change. Frozen inputs reproduce the November study.
 
-## Run OpenFOAM
+### Run OpenFOAM
 
 Install an OpenFOAM **OpenCFD v2512** distribution containing `blockMesh`, `checkMesh`, `simpleFoam`, `postProcess`, and the atmospheric models library. The Python process needs NumPy, SciPy, Rasterio and PyProj. Set `FOAM_BASHRC` to that installation’s `etc/bashrc`. For example:
 
@@ -52,7 +62,7 @@ For the complete sensitivity suite run the following and apply `./scripts/contin
 
 `scripts/independent.py` pairs observations using CET and UTC interpretations of the OPAS timestamps. It uses local model diagnostics if available, otherwise the reference diagnostics. Empty independent SE samples remain empty. Compare results with `data/processed_data/Baseline/independent.json` and review sample displacement and AGL for each instrument. Full solver results can vary with platform and OpenFOAM builds. The reference report preserves build-specific native field hashes.
 
-## What is supported by the evidence?
+### What is supported by the evidence?
 
 At Mazzucca, November 2026 has 720 hourly pairs. Above the inclusive 0.5 m/s threshold there are 393 NW and 50 SE hours. The median speeds of 1.7 and 1.8 m/s motivate the two inlets. The roughness is uniform at 0.3 m and the reference anemometer height is assumed to be 10 m. Actual instrument heights remain unconfirmed.
 

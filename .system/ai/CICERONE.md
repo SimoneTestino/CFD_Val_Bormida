@@ -1,6 +1,8 @@
 # Val Bormida workspace map
 
-Reviewed on 17 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+Reviewed on 20 December 2026 against the public project tree. This map covers the published research backend. The [working guide](AI_GUIDE.md) describes how to update it. Recheck this map when a case moves or its inputs change.
+
+The shortest independent check is [verify_findings.py](../../scripts/verify_findings.py) with its [single-fault tests](../../scripts/tests/test_verify_findings.py). See [run instructions](../../scripts/) before interpreting the outputs. For the six-day study, start with [calm-hour representability](../../Transport/Coastal_December/Transient/Continuous/Mazzucca/), the [transport and release experiment](../../Transport/Coastal_December/Transient/Continuous/CROSS.md) and [sensitivity to discretisation](../../Transport/Coastal_December/Transient/Nested/NUMERICS.md). The [Cairo inventory comparison](../../Observations/Cairo_Stations/Cairo_Works/) preserves conflicting annual values separately.
 
 | Starting question | First read | Follow the calculation |
 | --- | --- | --- |

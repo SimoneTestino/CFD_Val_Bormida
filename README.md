@@ -12,7 +12,16 @@ Wind speed matters most here when ventilation is weak. Across six days, the reco
 
 ## Reproduce the comparisons
 
-Start with the [offline verification](scripts/) of the frozen inputs and 1,350 model vectors. Each study below lists its own inputs, assumptions, commands and checks. The [six-day station comparison](Transport/Coastal_December/Transient/Continuous/MATCHED.md) explains how the simulated tracer and the observed nitrogen oxides are put on the same mass and time basis.
+Run these two commands from the repository root with Python 3.10 or later. They need only the standard library and work offline.
+
+```sh
+python3 -B -S scripts/verify_findings.py
+python3 -B -S -m unittest discover -s scripts/tests
+```
+
+The [audit](scripts/verify_findings.py) reconstructs the six-day wind comparison at Mazzucca, checks the hourly tracer balance and isolates the effect of changing the release separately from changing the valley wind. It also recomputes the [vehicle mass comparison](Observations/Stack_Scenarios/Traffic/) and [annual air indicators](Observations/Cairo_Stations/Annual_Context/). Add `--json` for the fifteen receptor contrasts, both sampling areas and a digest of every input.
+
+The [neutral baseline](scripts/) has a separate check of the frozen inputs and 1,350 model vectors. Each study below lists its own inputs, assumptions, commands and checks. The [six-day station comparison](Transport/Coastal_December/Transient/Continuous/MATCHED.md) explains how the simulated tracer and the observed nitrogen oxides are put on the same mass and time basis.
 
 | To investigate | Start here |
 | --- | --- |
