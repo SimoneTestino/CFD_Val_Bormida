@@ -1,0 +1,38 @@
+{
+  "1043": {
+    "anemometer_height_m": 10,
+    "elevation_m": 343,
+    "latitude": 44.38325,
+    "longitude": 8.28381,
+    "name": "SV-MAZZUCCA-MONTENOTTE",
+    "x_m": 442950.972,
+    "y_m": 4914690.407
+  },
+  "ME00200": {
+    "anemometer_height_m": null,
+    "elevation_m": 385,
+    "latitude": 44.33297,
+    "longitude": 8.38289,
+    "name": "Colle di Cadibona",
+    "x_m": 450801.267,
+    "y_m": 4909041.325
+  },
+  "ME00338": {
+    "anemometer_height_m": null,
+    "elevation_m": 450,
+    "latitude": 44.45176,
+    "longitude": 8.33939,
+    "name": "Dego - Girini",
+    "x_m": 447439.683,
+    "y_m": 4922263.023
+  },
+  "PIE-004201900": {
+    "anemometer_height_m": 10.0,
+    "elevation_m": 385.0,
+    "latitude": 44.40667,
+    "longitude": 8.18222,
+    "name": "BERGALLI",
+    "x_m": 434884.657,
+    "y_m": 4917367.575
+  }
+}

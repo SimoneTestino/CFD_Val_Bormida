@@ -1,0 +1,2 @@
+EXE_INC = -I$(LIB_SRC)/finiteVolume/lnInclude -I$(LIB_SRC)/meshTools/lnInclude $(COOLING_FLAGS)
+EXE_LIBS = -lfiniteVolume -lmeshTools $(COOLING_LIBS)

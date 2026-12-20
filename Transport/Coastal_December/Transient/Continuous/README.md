@@ -41,6 +41,8 @@ Speed error is the sum of absolute speed differences divided by the sum of obser
 * [Spatial supports](data/spatial-support.json) include cell-centre and interpolated values. Ground elevations and instrument heights remain separate. The first layer is centred about 10 m above model terrain. The [availability audit](data/availability.json) records what [Ferrere](https://retelimet.centrometeoligure.it/stazioni/meteo-cairo-montenotte/web/home.php?station=cairo-montenotte) and the [OPAS catalogue](https://opas.isprambiente.it/ws/) actually supplied when queried. An empty response cannot establish that the sensor never ran.
 * [Network records and station series](../../WRF/Verification/) contain the earlier measured-data checks. The [wind projection](../Assimilation/) and [instrument history](../Assimilation/Instrument_History/) explain the split and limitations.
 
+The [temperature check on the regional driver](Thermometry/) pairs WRF with four thermometers. During the 31 calm hours with high winds above the valley, WRF was 6.59 °C too warm at Cairo on average. In a separate 72-hour period it was 1.14 °C too cold. The [surface cooling experiment](../Nested/Cooling/) separates the effects of heat exchange and buoyancy.
+
 ## Why keep the hours before a measurement?
 
 In the 5 December interval 02–14 UTC, between 19.6% (ICON with local history) and 28.7% (regional WRF) of the mean Cengio tracer at Bragno had already been emitted before 02 UTC. These are paired calculations with and without the previous release, under the same changing wind. They demonstrate that the field at the beginning of a comparison matters. The values are not uncertainty limits.
