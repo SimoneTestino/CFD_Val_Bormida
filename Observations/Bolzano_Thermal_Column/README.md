@@ -15,3 +15,13 @@ python scripts/figure.py /path/to/cases /path/to/figures
 ```
 
 The comparison file records the source digests and thermal errors for both periods, plus independent historical tracer persistence controls. The verifier checks the native temperature fields against a tridiagonal finite-volume solution and an analytical sine-wave decay. Absolute time follows the authors' local clock. Scientific context and instruments are described in [Falocchi et al. (2020)](https://doi.org/10.5194/essd-12-277-2020).
+
+## An empty result and an incomplete record
+
+The [reader](scripts/btex_table.py) preserves a final empty field, even on the last record. A missing separator changes the number of fields and stops the import. The campaign analysis treats a recorded empty SF₆ result as an interval from 0 to 30 pptv for its tracer comparison. This convention is specific to the campaign and does not apply to a truncated row.
+
+The five tables used for the archive check contain 8,400 rows, including 79 SF₆ samples and 289 temperature profiles. The reader change leaves each of those records identical. The [format tests](scripts/test_btex_table.py) use small synthetic tables and run without a download.
+
+```sh
+python3 -B -S scripts/test_btex_table.py
+```
