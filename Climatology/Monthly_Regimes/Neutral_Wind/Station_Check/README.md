@@ -19,17 +19,17 @@ Use the [backend Python environment](../../../../README.md), including NumPy, Sh
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/omirl-cache"
 python ../../../acquire.py --from-year 2021 --to-year 2025
-python ../../../extra_sources.py
-python evaluate.py "$BORMIDA_HISTORY_CACHE" comparison.json
-python figure.py comparison.json figures
-python verify.py comparison.json
+python ../../../scripts/extra_sources.py
+python scripts/evaluate.py "$BORMIDA_HISTORY_CACHE" comparison.json
+python scripts/figure.py comparison.json figures
+python scripts/verify.py comparison.json
 ```
 
 The output preserves the exact input digests, the interval and sample count for each cohort, scores per period and regime, and the station/terrain sampling geometry. All individual OMIRL extracts stay in the local cache. The November scripts request the public regional service and may take time.
 
 ## Check against native OpenFOAM fields
 
-Reproduce the 36 fields using the [parent workflow](../README.md). Run `python spatial_sampling.py ../runs spatial.json` then `python verify.py comparison.json --spatial spatial.json`. This checks the recorded SHA-256 of every final velocity field, the pass station/UTC/speed imposed at the inlet, and the nearest first-layer cell at Dego. The second sample interpolates **both horizontal components** at the station's projected point before taking the magnitude. Bilinear weights invert the four surrounding cell centres' actual horizontal coordinates at the same model layer, with back-projection within one micrometre.
+Reproduce the 36 fields using the [parent workflow](../README.md). Run `python scripts/spatial_sampling.py ../runs spatial.json` then `python scripts/verify.py comparison.json --spatial spatial.json`. This checks the recorded SHA-256 of every final velocity field, the pass station/UTC/speed imposed at the inlet, and the nearest first-layer cell at Dego. The second sample interpolates **both horizontal components** at the station's projected point before taking the magnitude. Bilinear weights invert the four surrounding cell centres' actual horizontal coordinates at the same model layer, with back-projection within one micrometre.
 
 At Dego the cell centre is 190.1 m from the monitoring site, and the smoothed model ground lies 28.95 m below the reported station elevation. At the pass these differences are 214.9 m and 64.52 m. The model samples 10 m above its own ground. The instrument mounting heights have not been independently established. The imposed neutral logarithmic profile assumes a 10 m reference and uniform 0.30 m roughness. A single observed pass wind prescribes the inflow boundaries. The solver reached its 1,300-iteration cap in every case. The test isolates one spatial sampling choice. Thermal stratification, near-ground shelter and how representative the pass is of boundary winds remain unresolved.
 

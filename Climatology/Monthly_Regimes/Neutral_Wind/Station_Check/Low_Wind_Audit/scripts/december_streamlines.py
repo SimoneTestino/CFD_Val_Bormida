@@ -13,7 +13,10 @@ from pyproj import Transformer
 
 def pack(runs, report, solver, integration):
     sys.path.insert(0, str(solver.resolve()))
-    sys.path.insert(0, str(integration.resolve()))
+    curves = integration.resolve()
+    if (curves / "scripts/streamlines.py").is_file():
+        curves = curves / "scripts"
+    sys.path.insert(0, str(curves))
     from analyse import field
     from streamlines import integrate
 

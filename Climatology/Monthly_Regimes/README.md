@@ -9,13 +9,13 @@ Install the dependencies in the research backend and Shapely for the parent wind
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/../cache"
 python ../acquire.py --from-year 2021 --to-year 2025
-python acquire_weather.py "$BORMIDA_HISTORY_CACHE"
-python regimes.py "$BORMIDA_HISTORY_CACHE" replay.json
-python verify.py --table replay.json --cache "$BORMIDA_HISTORY_CACHE"
+python scripts/acquire_weather.py "$BORMIDA_HISTORY_CACHE"
+python scripts/regimes.py "$BORMIDA_HISTORY_CACHE" replay.json
+python scripts/verify.py --table replay.json --cache "$BORMIDA_HISTORY_CACHE"
 cmp replay.json monthly-regimes.json
 ```
 
-The published reference retains the SHA-256 of all fifteen input extracts. The provider may revise its historical series. The stand-alone offline command `python verify.py` checks the frequency denominators, ranks, sample dates and case inventory. Passing the cache also recounts measured wind classes and independently re-reads the coincident observations reported for all 36 selected hours.
+The published reference retains the SHA-256 of all fifteen input extracts. The provider may revise its historical series. The stand-alone offline command `python scripts/verify.py` checks the frequency denominators, ranks, sample dates and case inventory. Passing the cache also recounts measured wind classes and independently re-reads the coincident observations reported for all 36 selected hours.
 
 ## Wind roses for both stations
 
@@ -26,7 +26,7 @@ From this directory, install the [geographical dependencies](../../Geography/req
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/../cache"
 python ../acquire.py --from-year 2021 --to-year 2025
-python wind_rose.py --archive "$BORMIDA_HISTORY_CACHE" --out replay-rose.json --check
+python scripts/wind_rose.py --archive "$BORMIDA_HISTORY_CACHE" --out replay-rose.json --check
 cmp replay-rose.json wind-rose.json
 ```
 

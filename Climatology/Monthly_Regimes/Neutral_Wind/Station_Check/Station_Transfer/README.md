@@ -34,10 +34,10 @@ On 6,589 January–October hours with valid moving winds at both sites, mean hor
 From this directory, provide the checked OMIRL archive described in the [historical wind workflow](../../../../README.md) and a Python environment with the backend dependencies. The two additional January–October files can be acquired directly from Regione Liguria. Public records can be revised; the dated result is bound to the exact CSV digests retained in the output. The [regional archive guide](https://www.arpal.liguria.it/tematiche/meteo/servizi-agli-utenti.html) identifies the instrument data service and requests attribution to ARPAL.
 
 ```sh
-python capture.py /path/to/omirl_hourly_wind
-python assess.py /path/to/omirl_hourly_wind --out /tmp/dego-review
-python verify.py /path/to/omirl_hourly_wind --results /tmp/dego-review
-python model.py 2026-10-10T12:00Z 4.5 315 --parameters /tmp/dego-review/parameters.json
+python scripts/capture.py /path/to/omirl_hourly_wind
+python scripts/assess.py /path/to/omirl_hourly_wind --out /tmp/dego-review
+python scripts/verify.py /path/to/omirl_hourly_wind --results /tmp/dego-review
+python scripts/model.py 2026-10-10T12:00Z 4.5 315 --parameters /tmp/dego-review/parameters.json
 ```
 
 The example supplies a hypothetical 4.5 m/s wind from 315° at the pass. It demonstrates the input convention. The standalone prediction command uses NumPy and the saved coefficients. The verifier reconstructs the feature expansion and all new-period vector errors independently by the law of cosines. [Machine-readable evaluation](scores.json) · [Fitted parameters](parameters.json).

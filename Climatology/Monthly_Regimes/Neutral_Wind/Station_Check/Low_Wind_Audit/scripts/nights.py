@@ -13,9 +13,9 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 STATION_CHECK = HERE.parent.parent
-sys.path.insert(0, str(STATION_CHECK / "November_Vectors"))
+sys.path.insert(0, str(STATION_CHECK / "November_Vectors/scripts"))
 from compare import error_deg, from_deg, moving, nearest_response, omirl, vector
-sys.path.insert(0, str(STATION_CHECK.parent / "Inlet_Sensitivity"))
+sys.path.insert(0, str(STATION_CHECK.parent / "Inlet_Sensitivity/scripts"))
 from query import predict
 
 PROJECT = HERE.parents[5]

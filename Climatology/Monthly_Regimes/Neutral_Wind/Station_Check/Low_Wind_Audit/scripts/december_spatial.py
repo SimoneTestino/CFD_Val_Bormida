@@ -82,7 +82,10 @@ def read_archive(path):
 
 
 def evaluate(window, cache, archive, catalogue):
-    sys.path.insert(0, str(catalogue.resolve().parent))
+    responses = catalogue.resolve().parent
+    if (responses / "scripts/compare.py").is_file():
+        responses = responses / "scripts"
+    sys.path.insert(0, str(responses))
     from compare import (
         field_response,
         from_deg,

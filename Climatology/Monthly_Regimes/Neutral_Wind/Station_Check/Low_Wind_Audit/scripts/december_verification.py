@@ -63,8 +63,14 @@ def scores(rows):
 
 
 def assess(cache, snapshot, catalogue, parameters):
-    sys.path.insert(0, str(catalogue.parent))
-    sys.path.insert(0, str(parameters.parent))
+    responses = catalogue.parent
+    if (responses / "scripts/compare.py").is_file():
+        responses = responses / "scripts"
+    sys.path.insert(0, str(responses))
+    transfer = parameters.parent
+    if (transfer / "scripts/model.py").is_file():
+        transfer = transfer / "scripts"
+    sys.path.insert(0, str(transfer))
     from compare import (
         field_response,
         from_deg,

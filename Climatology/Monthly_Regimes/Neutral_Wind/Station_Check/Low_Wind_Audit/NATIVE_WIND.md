@@ -19,7 +19,7 @@ All five candidate meshes passed the solver's mesh checks. All reached the 1,300
 
 Use the tools in the [base wind package](../../../../../scripts/), the original regional terrain raster and the Python environment described there. The native fields are large and remain in the research workspace. The public JSON records the numerical checks, the source SHA-256 values and both the measured and calculated station velocities. The Bergalli speed and direction are regular instantaneous values at the end of each UTC hour. Dati forniti dall’Agenzia Regionale per la Protezione Ambientale del Piemonte.
 
-From this directory, set `WIND_PYTHON` to an absolute path, source the OpenCFD v2512 environment and point `REFERENCE_RUNS` to the five archived case directories. If needed, rebuild the reference cases with the [monthly replay](../../run.sh), passing a new output directory, month and rank. Set `BERGALLI_2024` to the three CSV files' directory described in the [acquisition notes](README.md). Use a new `EXPERIMENT_RUNS` directory for the alternative wind fields.
+From this directory, set `WIND_PYTHON` to an absolute path, source the OpenCFD v2512 environment and point `REFERENCE_RUNS` to the five archived case directories. If needed, rebuild the reference cases with the [monthly replay](../../scripts/run.sh), passing a new output directory, month and rank. Set `BERGALLI_2024` to the three CSV files' directory described in the [acquisition notes](README.md). Use a new `EXPERIMENT_RUNS` directory for the alternative wind fields.
 
 ```sh
 export WIND_FOAM_LIBRARY_PATH="${DYLD_LIBRARY_PATH:-}"

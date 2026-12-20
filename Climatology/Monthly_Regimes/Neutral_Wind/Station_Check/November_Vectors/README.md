@@ -41,8 +41,8 @@ Repeating every method on the 279 hours eligible under **all three** interpretat
 Python 3 and NumPy are sufficient. Obtain the two station files for November 2026 and the five Dego annual files from 2021–2025. Keep each original OMIRL CSV with its acquisition JSON. The checker verifies the CSV byte hashes against those receipts. Supply the archived OPAS 1043 JSON containing the first-level validated November measurements. The published output records the SHA-256 of every input, including that OPAS file. The raw station files are not included. [Liguria public meteorological data](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/) · [ISPRA OPAS, Mazzucca](https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json)
 
 ```sh
-python3 compare.py /path/to/omirl_hourly_wind /path/to/1043.json reproduced.json
-python3 verify.py /path/to/omirl_hourly_wind /path/to/1043.json --scores reproduced.json
+python3 scripts/compare.py /path/to/omirl_hourly_wind /path/to/1043.json reproduced.json
+python3 scripts/verify.py /path/to/omirl_hourly_wind /path/to/1043.json --scores reproduced.json
 ```
 
-[model_catalog.json](model_catalog.json) contains the numeric model inputs, reference and Dego sampled vectors (stored as speed and true wind-from bearing), native velocity field hashes and programme dates. It omits target observations. To recreate it from the original wind study, run `python3 extract_models.py /path/to/wind model_catalog.json`. [Verification](verify.py) independently evaluates the 36 native-hour errors by the law of cosines and checks the vector conventions for both normalisations of all 38 fields.
+[model_catalog.json](model_catalog.json) contains the numeric model inputs, reference and Dego sampled vectors (stored as speed and true wind-from bearing), native velocity field hashes and programme dates. It omits target observations. To recreate it from the original wind study, run `python3 scripts/extract_models.py /path/to/wind model_catalog.json`. [Verification](scripts/verify.py) independently evaluates the 36 native-hour errors by the law of cosines and checks the vector conventions for both normalisations of all 38 fields.

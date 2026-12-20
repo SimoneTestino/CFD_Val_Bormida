@@ -18,7 +18,7 @@ Dego contributes 13 days for scalar speed and 124 valid non-calm vectors. The re
 
 Both meshes passed OpenFOAM's check. Each run stopped at the 1,300-iteration cap; the final initial pressure residuals were 0.00222 and 0.00254. The net relative boundary-flux imbalance was below 1 × 10⁻⁹ and the last 100-iteration velocity RMS change below 0.00011 m/s. These diagnostics constrain numerical drift and conservation at the checked mesh and iteration count. Other seasons, other sectors, thermal stratification and emissions remain outside this experiment.
 
-For the original 36 cases, scaling each field to reproduce the measured speed exactly at the pass cell gives 2.706 m/s MAE at Dego compared with 2.662 m/s for the recorded fields. A pass-only normalisation did not resolve the representativeness error. [Original catalogue](../assets/index.json) · [Independent check on all three time conventions](verify.py)
+For the original 36 cases, scaling each field to reproduce the measured speed exactly at the pass cell gives 2.706 m/s MAE at Dego compared with 2.662 m/s for the recorded fields. A pass-only normalisation did not resolve the representativeness error. [Original catalogue](../assets/index.json) · [Independent check on all three time conventions](scripts/verify.py)
 
 ## Design fixed before sampling targets
 
@@ -38,10 +38,10 @@ export FOAM_BASHRC=/path/to/OpenFOAM-v2512/etc/bashrc
 export WIND_PYTHON=/path/to/geo-environment/bin/python
 archive=/path/to/source/05_GeoFAIR_Territory/2026-12-02/omirl_hourly_wind
 opas=/path/to/source/03_GeoFAIR_Observations/2026-12-01/1043.json
-./run.sh "$archive" "$opas" runs/cadibona cadibona
-./run.sh "$archive" "$opas" runs/mazzucca mazzucca
-"$WIND_PYTHON" evaluate.py "$archive" "$opas" runs results.json
-"$WIND_PYTHON" verify.py "$archive" "$opas" results.json
+./scripts/run.sh "$archive" "$opas" runs/cadibona cadibona
+./scripts/run.sh "$archive" "$opas" runs/mazzucca mazzucca
+"$WIND_PYTHON" scripts/evaluate.py "$archive" "$opas" runs results.json
+"$WIND_PYTHON" scripts/verify.py "$archive" "$opas" results.json
 ```
 
 [OMIRL meteorological data](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/) · [ISPRA OPAS public observations, Cairo–Mazzucca](https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json) · [Earlier November multi-regime comparison](../Station_Check/November_Vectors/README.md)
@@ -53,12 +53,12 @@ Prior field research illustrates the distinction between changing inlet forcing 
 For a new pair of accepted hourly observations, give the start of the same hour at both stations as timezone-aware ISO timestamps, followed by speed in m/s and true wind-from bearing in degrees. The portable station query uses the Python standard library and the bundled results. It accepts a November UTC hour, joint NW directions in [292.5°, 337.5°), pass speed 2.8–9.8 m/s and Mazzucca speed 0.6–3.1 m/s. These are the observed per-station selection-period ranges in the chosen sector. Checks of these individual ranges do not establish coverage of every possible joint combination. Missing observations, other regimes or unsupported speeds require another method. Responses include the model field identity and its amplitude multiplier. All three station estimates share that field and the same multiplier. No emissions or concentrations are calculated.
 
 ```sh
-python3 test_query.py
-python3 query.py --cadibona 2026-11-04T14:00:00Z 6.3 315 --mazzucca 2026-11-04T15:00:00+01:00 1.5 313.6
+python3 scripts/test_query.py
+python3 scripts/query.py --cadibona 2026-11-04T14:00:00Z 6.3 315 --mazzucca 2026-11-04T15:00:00+01:00 1.5 313.6
 ```
 
 With the reconstructed native Mazzucca case, append `--native-case runs/mazzucca --field-out november-wind.npz` to the query using the backend Python. This writes projected cell centres and east/grid-north/up velocity vectors for all 46,800 cells. It verifies the native velocity hash first. The filename must be new.
 
 The stricter operational input checks retain 123 of the 133 common November hours at Dego (speed MAE 0.475 m/s and bias +0.111 m/s), 20 at Bergalli and 26 at Mombarcaro. Complete scores for these restricted subsets are in `supported_query_scores`. The two fields represent one joint NW regime in November, independent of the existing annual field selector.
 
-In the public backend the November OMIRL captures can be obtained with `Climatology/extra_sources.py` and `BORMIDA_HISTORY_CACHE` pointing to the desired cache. The frozen OPAS file is distributed as `data/raw_data/1043.json`; the Piedmont station snapshots are in `data/raw_data/` and the terrain raster is in `data/processed_data/`. The private source directory names in the replay example can be replaced with this cache and the public OPAS path.
+In the public backend the November OMIRL captures can be obtained with `Climatology/scripts/extra_sources.py` and `BORMIDA_HISTORY_CACHE` pointing to the desired cache. The frozen OPAS file is distributed as `data/raw_data/1043.json`; the Piedmont station snapshots are in `data/raw_data/` and the terrain raster is in `data/processed_data/`. The private source directory names in the replay example can be replaced with this cache and the public OPAS path.

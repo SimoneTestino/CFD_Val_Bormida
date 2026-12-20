@@ -34,7 +34,7 @@ The handbook viewer reads the [sampled streamlines](data/december-native-streaml
 After reproducing the [native runs](NATIVE_WIND.md), the following command checks the velocity file digests and repeats the streamline integration. `EXPERIMENT_RUNS` must contain the two solved directories `5-mazzucca` and `8-mazzucca`. The same 44 Halton seeds cover the 30 km model domain in both cases. RK2 integrates forwards and backwards in the steady three-dimensional field and stops at the documented domain limits. Each vertex stores position rounded to metres and three-dimensional speed rounded to 0.001 m/s.
 
 ```sh
-"$WIND_PYTHON" scripts/december_streamlines.py "$EXPERIMENT_RUNS" data/december-native-comparison.json ../../../../../scripts ../.. /tmp/december-native-streamlines.json
+"$WIND_PYTHON" scripts/december_streamlines.py "$EXPERIMENT_RUNS" data/december-native-comparison.json ../../../../../scripts ../../scripts /tmp/december-native-streamlines.json
 cmp data/december-native-streamlines.json /tmp/december-native-streamlines.json
 ```
 
@@ -164,8 +164,8 @@ Run the following commands **from this directory** using Python 3.10+ and the pr
 export BORMIDA_HISTORY_CACHE="$HOME/.cache/val-bormida/omirl_hourly_wind"
 AUDIT_CACHE="$HOME/.cache/val-bormida/low-wind"
 python3 ../../../../acquire.py --from-year 2021 --to-year 2025
-python3 ../../../../extra_sources.py
-python3 ../Station_Transfer/capture.py "$BORMIDA_HISTORY_CACHE"
+python3 ../../../../scripts/extra_sources.py
+python3 ../Station_Transfer/scripts/capture.py "$BORMIDA_HISTORY_CACHE"
 python3 scripts/neighbors.py "$BORMIDA_HISTORY_CACHE" "$AUDIT_CACHE/low_wind_neighbors" --acquire
 python3 scripts/maxima.py "$AUDIT_CACHE/wind_hourly_maxima" "$BORMIDA_HISTORY_CACHE" --fetch
 python3 scripts/temperature_sources.py "$AUDIT_CACHE/omirl_hourly_temperature"

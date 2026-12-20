@@ -90,7 +90,10 @@ def prepare(paths):
     nov, opas, dec, data, cat, arome, out = paths
     from raw_audit import read_export
 
-    sys.path.insert(0, str(cat.resolve().parent))
+    responses = cat.resolve().parent
+    if (responses / "scripts/compare.py").is_file():
+        responses = responses / "scripts"
+    sys.path.insert(0, str(responses))
     from compare import (
         field_response,
         from_deg,

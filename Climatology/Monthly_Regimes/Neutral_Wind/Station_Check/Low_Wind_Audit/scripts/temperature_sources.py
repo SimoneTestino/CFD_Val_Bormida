@@ -12,7 +12,12 @@ from pathlib import Path
 from urllib.request import urlopen
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(next(p for p in HERE.parents if (p / "acquire.py").is_file() and (p / "summarise.py").is_file())))
+adapter = next(
+    folder for root in HERE.parents for folder in (root / "scripts", root)
+    if (folder / "acquire.py").is_file()
+    and ((root / "scripts/summarise.py").is_file() or (root / "summarise.py").is_file())
+)
+sys.path.insert(0, str(adapter))
 from acquire import get
 
 STATIONS = {

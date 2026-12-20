@@ -96,7 +96,10 @@ if __name__ == "__main__":
     cli.add_argument("--directory", type=Path, default=SITE.parent / "data")
     cli.add_argument("--out", type=Path, default=SITE.parent / "assets")
     args = cli.parse_args()
-    candidates = (parent / name for parent in SITE.parents for name in ("publications", "Publications"))
+    candidates = (
+        parent / name for parent in SITE.parents
+        for name in ("publications/scripts", "publications", "Publications/scripts", "Publications")
+    )
     fonts = next((p for p in candidates if (p / "plot_typography.py").is_file()), None)
     if fonts:
         sys.path.insert(0, str(fonts))
