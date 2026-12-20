@@ -8,7 +8,7 @@ How much can the choice of site change which monitoring station a plume reaches?
 
 Bragno is closer to Ferrania. Yet in the [two twelve-hour experiments](Transport/Coastal_December/Transient/), the larger contribution at Bragno comes from Cengio on 5 December 2026 and Ferrania on 8 December. The [continuous run](Transport/Coastal_December/Transient/Continuous/) allows earlier emissions to stay in the valley. Over the same final 96 hours, the two wind reconstructions agree on which site contributes more at Bragno and disagree at Mazzucca.
 
-Wind speed matters most here when ventilation is weak. Across six days, the reconstruction using earlier local observations detects just **one of 68 calm hours at Mazzucca**, where readings were withheld. Its absolute speed error sums to **52%** of the observed speed sum. The experiment can test transport sensitivity. Estimating future annual concentrations or health effects would require additional evidence.
+Wind speed matters most here when ventilation is weak. Across six days, the reconstruction using earlier local observations detects just [**one of 68 calm hours at Mazzucca**](Transport/Coastal_December/Transient/Continuous/Mazzucca/), where readings were withheld. Its absolute speed error sums to **52%** of the observed speed sum. The experiment can test transport sensitivity. Estimating future annual concentrations or health effects would require additional evidence.
 
 ## Reproduce the comparisons
 

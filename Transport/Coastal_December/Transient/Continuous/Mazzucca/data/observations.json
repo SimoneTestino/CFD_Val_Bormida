@@ -1,0 +1,901 @@
+{
+  "provider": "ARPAL via ISPRA OPAS",
+  "licence": "IODL 2.0",
+  "columns": [
+    "OPAS label",
+    "VEL. VENTO",
+    "DIR. VENTO",
+    "VALIDAZIONE"
+  ],
+  "station": "1043",
+  "additions": [
+    [
+      "16-12-2026 00",
+      "1.2",
+      "356.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 01",
+      "1.5",
+      "344.7",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 02",
+      "1.2",
+      "329.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 03",
+      "0.9",
+      "337.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 04",
+      "0.9",
+      "330.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 05",
+      "1.1",
+      "345.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 06",
+      "0.7",
+      "340.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 07",
+      "1.1",
+      "339.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 08",
+      "1.0",
+      "348.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 09",
+      "1.3",
+      "340.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 10",
+      "1.2",
+      "323.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 11",
+      "1.3",
+      "329.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 12",
+      "0.9",
+      "339.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 13",
+      "1.6",
+      "339.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 14",
+      "1.2",
+      "346.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 15",
+      "0.9",
+      "337.1",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 16",
+      "1.1",
+      "332.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 17",
+      "1.1",
+      "342.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 18",
+      "1.4",
+      "327.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 19",
+      "1.3",
+      "339.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 20",
+      "1.6",
+      "340.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 21",
+      "1.2",
+      "339.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 22",
+      "1.2",
+      "339.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "16-12-2026 23",
+      "0.8",
+      "353.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 00",
+      "0.5",
+      "0.7",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 01",
+      "0.5",
+      "345.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 02",
+      "0.6",
+      "334.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 03",
+      "0.5",
+      "334.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 04",
+      "1.3",
+      "335.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 05",
+      "0.8",
+      "342.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 06",
+      "0.8",
+      "340.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 07",
+      "0.3",
+      "319.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 08",
+      "0.8",
+      "349.2",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 09",
+      "1.5",
+      "324.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 10",
+      "1.3",
+      "334.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 11",
+      "1.2",
+      "1.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 12",
+      "2.2",
+      "334.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 13",
+      "2.2",
+      "326.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 14",
+      "1.7",
+      "320.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 15",
+      "1.7",
+      "325.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 16",
+      "1.7",
+      "321.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 17",
+      "1.1",
+      "336.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 18",
+      "1.1",
+      "329.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 19",
+      "1.9",
+      "335.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 20",
+      "1.5",
+      "331.2",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 21",
+      "1.3",
+      "342.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 22",
+      "1.6",
+      "328.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "17-12-2026 23",
+      "2.1",
+      "324.7",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 00",
+      "2.2",
+      "314.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 01",
+      "2.1",
+      "315.3",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 02",
+      "2.3",
+      "323.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 03",
+      "2.5",
+      "323.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 04",
+      "2.5",
+      "326.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 05",
+      "1.6",
+      "339.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 06",
+      "1.3",
+      "304.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 07",
+      "1.1",
+      "279.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 08",
+      "0.9",
+      "315.2",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 09",
+      "1.1",
+      "330.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 10",
+      "0.8",
+      "336.1",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 11",
+      "0.8",
+      "301.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 12",
+      "0.7",
+      "328.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 13",
+      "0.2",
+      "288.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 14",
+      "0.3",
+      "296.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 15",
+      "0.1",
+      "25.9",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 16",
+      "0.2",
+      "123.6",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 17",
+      "0.3",
+      "281.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 18",
+      "0.2",
+      "25.5",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 19",
+      "0.5",
+      "314.4",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 20",
+      "0.4",
+      "343.8",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 21",
+      "0.5",
+      "287.1",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 22",
+      "0.9",
+      "345.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "18-12-2026 23",
+      "0.7",
+      "334.0",
+      "OPERATORE_PRIMO_LIVELLO"
+    ],
+    [
+      "19-12-2026 00",
+      "1.1",
+      "341.7",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 01",
+      "0.7",
+      "333.6",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 02",
+      "0.2",
+      "320.4",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 03",
+      "0.2",
+      "286.9",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 04",
+      "0.0",
+      "46.5",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 05",
+      "0.1",
+      "275.7",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 06",
+      "0.1",
+      "319.3",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 07",
+      "0.8",
+      "336.5",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 08",
+      "0.2",
+      "357.2",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 09",
+      "0.1",
+      "0.9",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 10",
+      "0.8",
+      "328.8",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 11",
+      "0.7",
+      "329.1",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 12",
+      "1.5",
+      "338.2",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 13",
+      "1.0",
+      "331.1",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 14",
+      "2.7",
+      "330.6",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 15",
+      "1.8",
+      "331.0",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 16",
+      "1.2",
+      "309.1",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 17",
+      "1.4",
+      "324.8",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 18",
+      "1.0",
+      "313.5",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 19",
+      "1.0",
+      "336.9",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 20",
+      "0.3",
+      "0.2",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 21",
+      "0.6",
+      "335.3",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 22",
+      "0.7",
+      "322.0",
+      "STRUMENTALE"
+    ],
+    [
+      "19-12-2026 23",
+      "0.8",
+      "320.9",
+      "STRUMENTALE"
+    ],
+    [
+      "20-12-2026 00",
+      "1.1",
+      "305.1",
+      "STRUMENTALE"
+    ]
+  ],
+  "receipts": [
+    {
+      "station": "SV-MAZZUCCA-MONTENOTTE",
+      "code": "1043",
+      "channel": "val",
+      "source": "https://opas.isprambiente.it/ws/val/SV-MAZZUCCA-MONTENOTTE.json",
+      "source_sha256": "fe6499f619606183011c95f9721e9622cffabe9df11fa1b02c92df6238f47997",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:08.221989+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 720,
+      "available_speed": 720,
+      "first_label": "19-11-2026 00",
+      "last_label": "18-12-2026 23",
+      "local": "1043-val.json",
+      "wind_sha256": "1504884606bc1913c2bf60ffa9ba2d414d7325d8db2297b33fecba33d31f7543",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          720
+        ]
+      ]
+    },
+    {
+      "station": "SV-MAZZUCCA-MONTENOTTE",
+      "code": "1043",
+      "channel": "nrt",
+      "source": "https://opas.isprambiente.it/ws/nrt/SV-MAZZUCCA-MONTENOTTE.json",
+      "source_sha256": "cbda3d178dfc546e273d393b4795cf8e708e64b47fc5c34f60e9394e9b87d417",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:08.754251+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 721,
+      "available_speed": 721,
+      "first_label": "20-11-2026 00",
+      "last_label": "20-12-2026 00",
+      "local": "1043-nrt.json",
+      "wind_sha256": "014c5d8c78f2c7d730223ab3db736f720c84563796776294bb398a3f153389cc",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          696
+        ],
+        [
+          "STRUMENTALE",
+          25
+        ]
+      ]
+    },
+    {
+      "station": "SV-BRAGNO-MONTENOTTE",
+      "code": "1044",
+      "channel": "val",
+      "source": "https://opas.isprambiente.it/ws/val/SV-BRAGNO-MONTENOTTE.json",
+      "source_sha256": "b807041db639d6ec09f14fa93129866c8d19501f3f9cee43a147e20aa6e4679e",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:09.295353+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 720,
+      "available_speed": 0,
+      "first_label": "19-11-2026 00",
+      "last_label": "18-12-2026 23",
+      "local": "1044-val.json",
+      "wind_sha256": "61a0d71b4820fd174ee7d11754d384c05f74270116478d4e9c8a95fe74aeda27",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          720
+        ]
+      ]
+    },
+    {
+      "station": "SV-BRAGNO-MONTENOTTE",
+      "code": "1044",
+      "channel": "nrt",
+      "source": "https://opas.isprambiente.it/ws/nrt/SV-BRAGNO-MONTENOTTE.json",
+      "source_sha256": "ffb43e147b34a712b892ebc3b527bd9df72ebca561841f261654f785e1bd23b3",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:09.811431+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 721,
+      "available_speed": 0,
+      "first_label": "20-11-2026 00",
+      "last_label": "20-12-2026 00",
+      "local": "1044-nrt.json",
+      "wind_sha256": "fae002392577c19f209b8ec72884e6eae55b83be2e1c3192986d343c0cd14ddc",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          696
+        ],
+        [
+          "STRUMENTALE",
+          25
+        ]
+      ]
+    },
+    {
+      "station": "SV-CAIRO-SANGUINETTI",
+      "code": "1187",
+      "channel": "val",
+      "source": "https://opas.isprambiente.it/ws/val/SV-CAIRO-SANGUINETTI.json",
+      "source_sha256": "41441db9e972aa0a7f7f36f65f7ad84ae3c2d95b2bf74f13b2aa60e5ab1f31de",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:10.244591+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 720,
+      "available_speed": 0,
+      "first_label": "19-11-2026 00",
+      "last_label": "18-12-2026 23",
+      "local": "1187-val.json",
+      "wind_sha256": "61a0d71b4820fd174ee7d11754d384c05f74270116478d4e9c8a95fe74aeda27",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          720
+        ]
+      ]
+    },
+    {
+      "station": "SV-CAIRO-SANGUINETTI",
+      "code": "1187",
+      "channel": "nrt",
+      "source": "https://opas.isprambiente.it/ws/nrt/SV-CAIRO-SANGUINETTI.json",
+      "source_sha256": "afa7fcff7fb6e86b2b93b617d0a2c243b17949d14ed9cd238771512d18e4752e",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:10.802752+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 721,
+      "available_speed": 0,
+      "first_label": "20-11-2026 00",
+      "last_label": "20-12-2026 00",
+      "local": "1187-nrt.json",
+      "wind_sha256": "fae002392577c19f209b8ec72884e6eae55b83be2e1c3192986d343c0cd14ddc",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          696
+        ],
+        [
+          "STRUMENTALE",
+          25
+        ]
+      ]
+    },
+    {
+      "station": "SV-CARCARE",
+      "code": "1045",
+      "channel": "val",
+      "source": "https://opas.isprambiente.it/ws/val/SV-CARCARE.json",
+      "source_sha256": "f9193b257b5f60cb3593048990c9757d0065afe3421a7b16b73a98662355cd0e",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:11.218560+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 720,
+      "available_speed": 0,
+      "first_label": "19-11-2026 00",
+      "last_label": "18-12-2026 23",
+      "local": "1045-val.json",
+      "wind_sha256": "61a0d71b4820fd174ee7d11754d384c05f74270116478d4e9c8a95fe74aeda27",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          720
+        ]
+      ]
+    },
+    {
+      "station": "SV-CARCARE",
+      "code": "1045",
+      "channel": "nrt",
+      "source": "https://opas.isprambiente.it/ws/nrt/SV-CARCARE.json",
+      "source_sha256": "0ab5e8518e85c96975b01d42b188a5f3d05b22384ac53443024a62635d6df6b0",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:11.661005+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 721,
+      "available_speed": 0,
+      "first_label": "20-11-2026 00",
+      "last_label": "20-12-2026 00",
+      "local": "1045-nrt.json",
+      "wind_sha256": "a293902f7d7aeecb07f72e59c9fb9018ec9a21dd17c3023c30eb8a4dd1f2d237",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          696
+        ],
+        [
+          "STRUMENTALE",
+          17
+        ],
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          8
+        ]
+      ]
+    },
+    {
+      "station": "SV-PARASACCO-CENGIO",
+      "code": "1047",
+      "channel": "val",
+      "source": "https://opas.isprambiente.it/ws/val/SV-PARASACCO-CENGIO.json",
+      "source_sha256": "bb90bd882e1de99178c1d2c81d47c08b6d6f9a8d53cdaa90ed112ff128dfb71e",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:12.219640+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 720,
+      "available_speed": 0,
+      "first_label": "19-11-2026 00",
+      "last_label": "18-12-2026 23",
+      "local": "1047-val.json",
+      "wind_sha256": "61a0d71b4820fd174ee7d11754d384c05f74270116478d4e9c8a95fe74aeda27",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          720
+        ]
+      ]
+    },
+    {
+      "station": "SV-PARASACCO-CENGIO",
+      "code": "1047",
+      "channel": "nrt",
+      "source": "https://opas.isprambiente.it/ws/nrt/SV-PARASACCO-CENGIO.json",
+      "source_sha256": "8059bef0ee123be43dc70bb38bfc92286ffbc871a5762d3ff2ec459355c7533d",
+      "provider": "ARPAL via ISPRA OPAS",
+      "licence": "IODL 2.0",
+      "utc": "2026-12-20T00:30:12.702470+00:00",
+      "columns": [
+        "STR_DATA_OSSERVAZIONE",
+        "VEL. VENTO",
+        "DIR. VENTO",
+        "VALIDAZIONE"
+      ],
+      "number": 721,
+      "available_speed": 0,
+      "first_label": "20-11-2026 00",
+      "last_label": "20-12-2026 00",
+      "local": "1047-nrt.json",
+      "wind_sha256": "fae002392577c19f209b8ec72884e6eae55b83be2e1c3192986d343c0cd14ddc",
+      "flag_runs": [
+        [
+          "OPERATORE_PRIMO_LIVELLO",
+          696
+        ],
+        [
+          "STRUMENTALE",
+          25
+        ]
+      ]
+    }
+  ]
+}

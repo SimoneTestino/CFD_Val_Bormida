@@ -1,0 +1,32 @@
+{
+  "id": "1043",
+  "name": "SV-MAZZUCCA-MONTENOTTE",
+  "provider": "ARPAL via ISPRA OPAS",
+  "station_url": "https://opas.isprambiente.it/str_dataview_station/1043",
+  "station_html_20261201_sha256": "2b6eefe05489a84f9e14817ec587cbff9cf62ba78e2cba75eb79f3a22ad568db",
+  "elevation_m": 343,
+  "lon_lat": [8.28381, 44.38325],
+  "inventory_url": "https://opas.isprambiente.it/ws/rete_monitoraggio.json",
+  "inventory_20261201_sha256": "d154025d25625715b995f43cf9914c0a9c4a99ed3d13235caff459b8dfcb467d",
+  "gauss_boaga": [1442977, 4914709],
+  "gauss_boaga_epsg": 3003,
+  "nominal_m_agl": 10,
+  "height_year": 2025,
+  "report_url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-QA-2025-valbormida.pdf",
+  "report_sha256": "57d823be5dac85723ca2fdf12cba041d3086713facd679b916b0bca389b3084f",
+  "height_source": "PDF page 4, table 1, wind speed and direction at Mazzucca and Bragno",
+  "historical_source": "PDF pages 43 and 44, figures B3 and B4. Visual readings rounded to 0.1 percentage points. The charts use hourly data and the first speed band begins at 0.5 m/s.",
+  "historical_calm_percent_approximate": {
+    "2023": 44.7,
+    "2024": 26.6,
+    "2025": 26.4,
+    "2026_Jan_May": 24.4
+  },
+  "unknown_in_december_2026": [
+    "instrument model and service log",
+    "continuity of the 2025 mast configuration",
+    "response threshold and quality rules for low winds",
+    "scalar or vector averaging and exact integration window",
+    "local obstacle exposure"
+  ]
+}

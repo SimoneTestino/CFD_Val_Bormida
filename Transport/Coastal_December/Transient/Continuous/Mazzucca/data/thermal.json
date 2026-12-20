@@ -1,0 +1,337 @@
+{
+  "available": 1079,
+  "complete": 1079,
+  "wind_inputs": {
+    "ME00338": {
+      "site": "DEGO - GIRINI",
+      "sha256": "e00687b92311364bfa0d13db2c46f88998fceaf2b766c83fb0aceea433d15b2e"
+    },
+    "ME00200": {
+      "site": "COLLE DI CADIBONA",
+      "sha256": "b9771b6ff730030050fdf83d5eff4e2f96a568f45e3e5d97c6053f4036c40bae"
+    }
+  },
+  "comparisons": {
+    "november": {
+      "all": {
+        "n": 720,
+        "calms": 84,
+        "dates": 30
+      },
+      "thermal": {
+        "upper_warmer": {
+          "yes": {
+            "n": 26,
+            "calms": 13,
+            "dates": 10
+          },
+          "no": {
+            "n": 694,
+            "calms": 71,
+            "dates": 30
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 351,
+            "calms": 56,
+            "dates": 30
+          },
+          "no": {
+            "n": 369,
+            "calms": 28,
+            "dates": 30
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 12,
+            "calms": 6,
+            "dates": 6
+          },
+          "no": {
+            "n": 708,
+            "calms": 78,
+            "dates": 30
+          }
+        }
+      },
+      "night": {
+        "upper_warmer": {
+          "yes": {
+            "n": 19,
+            "calms": 8,
+            "dates": 8
+          },
+          "no": {
+            "n": 281,
+            "calms": 48,
+            "dates": 30
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 180,
+            "calms": 40,
+            "dates": 30
+          },
+          "no": {
+            "n": 120,
+            "calms": 16,
+            "dates": 29
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 11,
+            "calms": 5,
+            "dates": 5
+          },
+          "no": {
+            "n": 289,
+            "calms": 51,
+            "dates": 30
+          }
+        }
+      },
+      "mazzucca_calm": {
+        "ME00338": {
+          "n": 84,
+          "mean_m_s": 1.064286,
+          "calms": 0
+        },
+        "ME00200": {
+          "n": 84,
+          "mean_m_s": 5.12619,
+          "calms": 0
+        }
+      },
+      "mazzucca_other": {
+        "ME00338": {
+          "n": 636,
+          "mean_m_s": 1.608176,
+          "calms": 7
+        },
+        "ME00200": {
+          "n": 636,
+          "mean_m_s": 5.849686,
+          "calms": 0
+        }
+      }
+    },
+    "six_days": {
+      "all": {
+        "n": 144,
+        "calms": 68,
+        "dates": 6
+      },
+      "thermal": {
+        "upper_warmer": {
+          "yes": {
+            "n": 17,
+            "calms": 17,
+            "dates": 3
+          },
+          "no": {
+            "n": 127,
+            "calms": 51,
+            "dates": 6
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 91,
+            "calms": 57,
+            "dates": 6
+          },
+          "no": {
+            "n": 53,
+            "calms": 11,
+            "dates": 6
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 11,
+            "calms": 11,
+            "dates": 3
+          },
+          "no": {
+            "n": 133,
+            "calms": 57,
+            "dates": 6
+          }
+        }
+      },
+      "night": {
+        "upper_warmer": {
+          "yes": {
+            "n": 8,
+            "calms": 8,
+            "dates": 3
+          },
+          "no": {
+            "n": 52,
+            "calms": 36,
+            "dates": 6
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 56,
+            "calms": 44,
+            "dates": 6
+          },
+          "no": {
+            "n": 4,
+            "calms": 0,
+            "dates": 2
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 8,
+            "calms": 8,
+            "dates": 3
+          },
+          "no": {
+            "n": 52,
+            "calms": 36,
+            "dates": 6
+          }
+        }
+      },
+      "mazzucca_calm": {
+        "ME00338": {
+          "n": 68,
+          "mean_m_s": 0.894118,
+          "calms": 1
+        },
+        "ME00200": {
+          "n": 68,
+          "mean_m_s": 7.827941,
+          "calms": 0
+        }
+      },
+      "mazzucca_other": {
+        "ME00338": {
+          "n": 76,
+          "mean_m_s": 1.892105,
+          "calms": 1
+        },
+        "ME00200": {
+          "n": 76,
+          "mean_m_s": 6.493421,
+          "calms": 0
+        }
+      }
+    },
+    "rest_december": {
+      "all": {
+        "n": 215,
+        "calms": 57,
+        "dates": 9
+      },
+      "thermal": {
+        "upper_warmer": {
+          "yes": {
+            "n": 32,
+            "calms": 13,
+            "dates": 6
+          },
+          "no": {
+            "n": 183,
+            "calms": 44,
+            "dates": 9
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 126,
+            "calms": 40,
+            "dates": 9
+          },
+          "no": {
+            "n": 89,
+            "calms": 17,
+            "dates": 9
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 20,
+            "calms": 8,
+            "dates": 6
+          },
+          "no": {
+            "n": 195,
+            "calms": 49,
+            "dates": 9
+          }
+        }
+      },
+      "night": {
+        "upper_warmer": {
+          "yes": {
+            "n": 15,
+            "calms": 10,
+            "dates": 5
+          },
+          "no": {
+            "n": 74,
+            "calms": 22,
+            "dates": 9
+          }
+        },
+        "both_cooling": {
+          "yes": {
+            "n": 70,
+            "calms": 28,
+            "dates": 9
+          },
+          "no": {
+            "n": 19,
+            "calms": 4,
+            "dates": 4
+          }
+        },
+        "both_conditions": {
+          "yes": {
+            "n": 13,
+            "calms": 8,
+            "dates": 5
+          },
+          "no": {
+            "n": 76,
+            "calms": 24,
+            "dates": 9
+          }
+        }
+      },
+      "mazzucca_calm": {
+        "ME00338": {
+          "n": 57,
+          "mean_m_s": 1.005263,
+          "calms": 1
+        },
+        "ME00200": {
+          "n": 57,
+          "mean_m_s": 4.903509,
+          "calms": 0
+        }
+      },
+      "mazzucca_other": {
+        "ME00338": {
+          "n": 158,
+          "mean_m_s": 1.805063,
+          "calms": 0
+        },
+        "ME00200": {
+          "n": 158,
+          "mean_m_s": 4.914557,
+          "calms": 0
+        }
+      }
+    }
+  }
+}
