@@ -13,7 +13,7 @@ From the basin_flow directory, first build the original January case in native/ 
 ```sh
 python Full_Domain/scripts/export.py --case native --output Full_Domain/generated
 python Contrasting_Winds/scripts/forcing.py
-./run.sh Contrasting_Winds/native Contrasting_Winds/forcing.json --result Contrasting_Winds/result.json --mesh native/constant/polyMesh
+./scripts/run.sh Contrasting_Winds/native Contrasting_Winds/forcing.json --result Contrasting_Winds/result.json --mesh native/constant/polyMesh
 python Contrasting_Winds/scripts/trajectories.py --output Contrasting_Winds/generated
 ```
 

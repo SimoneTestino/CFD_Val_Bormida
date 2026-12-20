@@ -4,7 +4,7 @@ Every streamline is integrated in both directions inside the solved 3D grid.
 Projection selects the curves that cross the image. XY coordinates are metres
 relative to the reported EPSG:32632 origin. Z is absolute EGM2008 orthometric
 height in metres. The fourth value is speed in m/s. Regenerate the input
-with the parent Basin_Flow/run.sh; point --case to that case directory.
+with the parent Basin_Flow/scripts/run.sh; point --case to that case directory.
 """
 from argparse import ArgumentParser
 import hashlib

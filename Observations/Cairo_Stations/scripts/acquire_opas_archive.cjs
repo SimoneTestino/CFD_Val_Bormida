@@ -1,5 +1,5 @@
 // Submit and collect public Dataview downloads using the site's anonymous station workflow.
-// Usage: node acquire_opas_archive.cjs YYYY-MM-DD YYYY-MM-DD DIRECTORY
+// Usage: node scripts/acquire_opas_archive.cjs YYYY-MM-DD YYYY-MM-DD DIRECTORY
 const fs = require("node:fs/promises");
 const path = require("node:path");
 const {createHash} = require("node:crypto");

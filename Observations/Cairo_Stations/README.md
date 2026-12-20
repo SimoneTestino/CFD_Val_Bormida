@@ -61,6 +61,6 @@ The PM records with numerical values at Mazzucca, Bragno and Villa Sanguinetti o
 For acquisition use Node.js with `playwright-core` available and its matching WebKit browser installed, or download the station ZIPs using the anonymous Dataview interface. The Python check reads the ZIPs offline. Use a separate source cache for each extraction period.
 
 ```sh
-node acquire_opas_archive.cjs 2021-01-01 2026-11-30 /path/to/opas-multiyear-cache
+node scripts/acquire_opas_archive.cjs 2021-01-01 2026-11-30 /path/to/opas-multiyear-cache
 python3 scripts/opas_archive.py /path/to/opas-multiyear-cache 2021-01-01 2026-11-30 opas-2021-2026.json
 ```

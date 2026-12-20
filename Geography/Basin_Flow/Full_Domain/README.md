@@ -7,7 +7,7 @@ This export follows air trajectories through the existing 121 × 130 km OpenFOAM
 Use the Python environment and OpenCFD v2512 installation described in the parent directory. From `Geography/Basin_Flow`, run the existing case once, then export and verify it. If the field already exists, start at the second command. `--case` can point to an existing native run and `--output` can select an output directory.
 
 ```sh
-./run.sh native forcing.json
+./scripts/run.sh native forcing.json
 python Full_Domain/scripts/export.py --case native --output Full_Domain/generated
 python Full_Domain/scripts/verify.py --case native --output Full_Domain/generated
 ```

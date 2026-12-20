@@ -12,7 +12,7 @@ Use the Python dependencies for terrain and regional wind plus Shapely 2.1 or la
 
 ```sh
 python scripts/terrain.py raw-glo90
-./run.sh native forcing.json
+./scripts/run.sh native forcing.json
 python scripts/view.py native ARPA_Bormida_Orba.geojson
 python scripts/overview_paths.py view.json
 ```
