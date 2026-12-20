@@ -15,6 +15,8 @@ Each number is the mean in the lowest model cell at the monitoring address durin
 
 At Bragno and Villa Sanguinetti the mean is higher for Ferrania in both reconstructions. **At Mazzucca the order reverses.** This remains true when each cell is replaced by the mean over the same nine-cell neighbourhood. Relative magnitudes at a single address depend strongly on the grid, the source profile and the meteorological input. Neither four days nor two reconstruction choices establish an annual ranking of sites.
 
+The [daily contributions](TIMING_RESULTS.md) show how much depends on **8 December**. In the central cell at Bragno, three days favour a larger contribution from Cengio. The fourth day sets the sign of the whole comparison. At Mazzucca both reconstructions also agree on the daily order, while disagreeing on the four-day mean.
+
 Read the [signed differences and mass budgets](data/assessment.json), the [hourly records](data/runs/) and the [interactive reconstruction](https://colivingliguria.pages.dev/library/environment/incinerator/quality?lang=en#hourly-flight). The map shows tracer present at the **end** of the selected hour, the table the **mean during** that hour. A streamline shows the horizontal wind in the first model layer. A volume can persist from earlier winds and pass through other layers.
 
 ## What did the wind instruments actually see?
