@@ -6,11 +6,11 @@ From this directory, using Python and NumPy, run:
 
 ```sh
 python3 -m pip install numpy
-python3 -m unittest -v test_relief.py
-python3 run.py inputs results --download
+python3 -m unittest discover -s scripts -p test_relief.py -v
+python3 scripts/run.py inputs results --download
 ```
 
-The two HTTPS downloads are the public grid metadata and 3,151,022 binary bytes of elevations. Their SHA-256 values are pinned in `run.py`. Once the inputs are present, omit `--download` for offline replay. Run `python3 profile.py inputs results` with Matplotlib installed to regenerate the two profile figures. The verification environment used NumPy 2.5.5 and Matplotlib 3.11.2. Generated assets belong in the selected results directory.
+The two HTTPS downloads are the public grid metadata and 3,151,022 binary bytes of elevations. The [input loader](scripts/run.py) checks both files against their expected SHA-256 digests. Once the inputs are present, omit `--download` for offline replay. Run `python3 scripts/profile.py inputs results` with Matplotlib installed to regenerate the two profile figures. The verification environment used NumPy 2.5.5 and Matplotlib 3.11.2. Generated assets belong in the selected results directory.
 
 ## Reading the results
 
