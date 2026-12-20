@@ -64,7 +64,7 @@ The [wind-audit renderer](../Climatology/Monthly_Regimes/Neutral_Wind/Station_Ch
 From this directory, the Python standard library is sufficient to recreate the numerical catalogue used on the air-quality page. The 36 source-free wind cases include the time of the observation at the pass, the wind speed measured and modelled at Dego, and the digest of the original velocity field. Each of the three near-field runs supplies a temperature and vertical velocity profile at four heights. The two calculations have different domains and boundary conditions.
 
 ```sh
-python model_catalogue.py \
+python scripts/model_catalogue.py \
   ../Climatology/Monthly_Regimes/monthly-regimes.json \
   ../Climatology/Monthly_Regimes/Neutral_Wind/assets/index.json \
   ../Thermal/Industrial_Stack/reference.json val-bormida-model-cases.json
@@ -80,16 +80,16 @@ The [Ferrania stack-temperature figure](Ferrania_Stack_Figure/) combines a hypot
 
 Two [perspectives on the Ferrania plume](Ferrania_Crosswind_Figure/) show the three-dimensional passive-tracer solution over the terrain under a 3 m/s crosswind. The images share a georeferenced field and illustrate its concentrated core and diluted fringes. Source data, camera parameters, optical transfer and reproduction commands are available with the figures.
 
-## Current wind and industrial-jet figures in the engineering report
+## Earlier two-plate report on wind and the industrial jet
 
-The bilingual report uses two vector figures. The wind figure pairs observed and reconstructed speed at Dego on the 49 December hours with supported inflow. Symbols show daily means and the labels report the matched hourly counts. The thermal figure projects the connected isothermal surfaces of the fine industrial OpenFOAM field onto the vertical plane parallel to the ambient wind. Both axes have the same physical scale.
+This version used two vector figures. See [Transport figures](Transport_Figures/) for the later four-plate report. The wind figure pairs observed and reconstructed speed at Dego on the 49 December hours with supported inflow. Symbols show daily means and the labels report the matched hourly counts. The thermal figure projects the connected isothermal surfaces of the fine industrial OpenFOAM field onto the vertical plane parallel to the ambient wind. Both axes have the same physical scale.
 
 The report's LaTeX style defines the page colour with `\definecolor{BormidaReaderPaper}{HTML}{FFF8E7}` and supplies `EEInk` for linework. The two industrial halls use a 0.35 pt `EEInk!32` outline and a fill of 3% ink mixed into the page colour (`EEInk!3!BormidaReaderPaper`). The stack uses `EEInk!62`. The three warm colours match the 16, 30 and 70 °C isotherms in the legend. In the wind plate the dark circle denotes the observation and the blue-ink diamond denotes the reconstruction.
 
 To regenerate the two TikZ files with Python, NumPy and Shapely 2, run the following from this directory. The report supplies the typography and language macros.
 
 ```sh
-python3 current_report_figures.py \
+python3 scripts/current_report_figures.py \
   ../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/data/december-verification.json \
   ../Thermal/Industrial_Crosswind/data/field.json /tmp/val-bormida-report
 ```
