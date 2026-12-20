@@ -4,6 +4,8 @@
 
 **Start with the [six-day experiment](Continuous/).** The calculation keeps the source on, with 48 hours for the tracer to accumulate and 96 hours for comparison. At Mazzucca, the order of the two sites reverses when the wind reconstruction changes. [Independent wind checks](Continuous/data/wind-check.json) and a [separate test of previous readings](Assimilation/Local_History/) explain why this matters. The shorter experiments below isolate individual changes in the transport.
 
+The [weak-wind calculation](Weak_Crosswind/) follows the jet across a plane 150 m from the stack. At 2 m/s, halving the time step moves its mean height by 20 cm. At 1.5 m/s, consecutive windows differ by almost 12 m. These tests describe the transfer to the valley grid. They do not measure error at a station.
+
 ## Two twelve-hour episodes
 
 A site 7.37 km from Bragno can put more tracer in its model cell than one 2.36 km away. In the 5 December case, Cengio gives the larger 12 h mean there. On 8 December, Ferrania does. The comparison holds the source rate fixed. Neither site has a measured stack release in this study.

@@ -26,6 +26,7 @@ The [neutral baseline](scripts/) has a separate check of the frozen inputs and 1
 | To investigate | Start here |
 | --- | --- |
 | Can a station be reproduced without its current reading? | [576 hours at three stations](Transport/Coastal_December/Transient/Assimilation/) · [288 further hours](Transport/Coastal_December/Transient/Assimilation/Post_Projection/) · [43 terrain surveys](Transport/Coastal_December/Transient/Assimilation/Exposure/) |
+| Where does a hot jet travel in weak winds? | [Profiles 150 m from the stack](Transport/Coastal_December/Transient/Weak_Crosswind/) · [Numerical checks](Transport/Coastal_December/Transient/Weak_Crosswind/DESIGN.md) |
 | Does the nearer site always give the higher response? | [Changing winds over twelve hours](Transport/Coastal_December/Transient/) · [Cell size and sampling](Transport/Coastal_December/Transient/TERRAIN_TEST.md) |
 | How sensitive are the results to the grid? | [Terrain and transport at 1,000, 250 and 125 metres](Transport/Coastal_December/Transient/Nested/) |
 | Can we compare the coke works and an incinerator? | [Three annual inventories for Cairo and a reference in Modena](Observations/Cairo_Stations/Cairo_Works/) |

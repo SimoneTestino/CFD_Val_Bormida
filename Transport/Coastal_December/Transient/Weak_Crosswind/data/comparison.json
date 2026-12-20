@@ -1,0 +1,35 @@
+{
+  "slow_stationary_support": false,
+  "steady_to_transient_3_m_s": {
+    "below_lip_change": 0.0003211946128260923,
+    "flux_share_absolute_sum": 0.003546901140694516,
+    "height_change_m": -0.07557114343526905,
+    "height_pass": true,
+    "profile_pass": true
+  },
+  "three_m_s_stationary_support": true,
+  "two_m_s_repeatable": true,
+  "two_m_s_time_step": {
+    "both": {
+      "below_lip_change": 6.748371943719137e-05,
+      "flux_share_absolute_sum": 0.007242006824492562,
+      "height_change_m": -0.19695302730210074,
+      "height_pass": true,
+      "profile_pass": true
+    },
+    "first": {
+      "below_lip_change": 6.341130128303821e-05,
+      "flux_share_absolute_sum": 0.0068067745069166205,
+      "height_change_m": -0.18534269500588607,
+      "height_pass": true,
+      "profile_pass": true
+    },
+    "second": {
+      "below_lip_change": 7.156252546286273e-05,
+      "flux_share_absolute_sum": 0.007678960126566006,
+      "height_change_m": -0.20860962274150552,
+      "height_pass": true,
+      "profile_pass": true
+    }
+  }
+}
