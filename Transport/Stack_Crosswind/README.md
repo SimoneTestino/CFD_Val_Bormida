@@ -45,9 +45,9 @@ terrain=data/ferrania-grade-10m.npz
 ./run.sh runs/flat6 base 1200
 ./run.sh runs/terrain4 coarse 1000 "$terrain"
 ./run.sh runs/terrain6 base 1200 "$terrain"
-"$NUMPY_PYTHON" check.py runs/flat4 runs/flat6 processed_data/flat
-"$NUMPY_PYTHON" check.py runs/terrain4 runs/terrain6 processed_data/ferrania
-"$NUMPY_PYTHON" compare.py processed_data/flat/checks.json processed_data/ferrania/checks.json processed_data/comparison.json
+"$NUMPY_PYTHON" scripts/check.py runs/flat4 runs/flat6 processed_data/flat
+"$NUMPY_PYTHON" scripts/check.py runs/terrain4 runs/terrain6 processed_data/ferrania
+"$NUMPY_PYTHON" scripts/compare.py processed_data/flat/checks.json processed_data/ferrania/checks.json processed_data/comparison.json
 ```
 
 The compact NPZ fields have axes in metres and arrays ordered z, y, x. C contains native finite-volume cell means, with NaN inside the solid. The terrain file also exports the native physical coordinate of each fluid cell centre in x_physical_m, y_physical_m and z_physical_m. Below 60 m, use these physical coordinates when sampling the solution. A visual opacity threshold selects a visible portion of the continuous field. It is independent of emissions, meteorology and numerical mesh settings.

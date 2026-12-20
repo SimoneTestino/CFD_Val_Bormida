@@ -1,7 +1,7 @@
 """Build a self-contained Blender scene of the full-scale axisymmetric hot-air case.
 
-blender -b -t 2 -P build_blender.py -- field.json industrial-stack.blend
-blender -b -t 2 industrial-stack.blend -P build_blender.py -- --verify field.json
+blender -b -t 2 -P scripts/build_blender.py -- field.json industrial-stack.blend
+blender -b -t 2 industrial-stack.blend -P scripts/build_blender.py -- --verify field.json
 """
 import argparse
 import hashlib
@@ -204,7 +204,7 @@ def setup(data,src,out):
         "The cylinder represents the 60 m outlet above ground, internal diameter 2.612 m (rounded). The source is continuously supplied. This is the 100 s fine-grid snapshot in calm, 10 °C air, with 140 °C at the outlet.\n\n"
         "Left is a three-dimensional display of temperature excess. Orbit the scene to inspect the volume. It is not a visible-pollutant forecast. The cylinder is the only represented solid. The 1 m voxels sample the native axisymmetric cell that contains each voxel centre. Colour and opacity only help see the temperature excess.\n\n"
         "The second representation uses native face boundaries. Its left half shows temperature; its right half shows signed vertical velocity. Select the meridional mesh and open a Spreadsheet editor on Face. Read temperature_C, vertical_speed_m_s, native_radius_m and native_height_m. Values have the same 0.001 precision as the supplied field. Both halves share the same 7,808 original axisymmetric cells. There are no fluid values inside the shaft.\n\n"
-        "Source: OpenFOAM hot fine-mesh field, CFD_Val_Bormida/Thermal/Industrial_Stack. Rebuild with case.py, evaluate.py and build_blender.py. field.json is embedded in this file. To append to another Blender project use File > Append > Scene.\n")
+        "Source: OpenFOAM hot fine-mesh field, CFD_Val_Bormida/Thermal/Industrial_Stack. Rebuild with scripts/case.py, scripts/evaluate.py and scripts/build_blender.py. field.json is embedded in this file. To append to another Blender project use File > Append > Scene.\n")
     scene["field_sha256"]=hashlib.sha256(raw).hexdigest()
     scene["stack_height_m"]=data["stack_height_m"];scene["solver_time_s"]=data["integration_s"]
     scene["author"]="Simone Testino";scene["publisher"]="ColivingLiguria S.r.l."

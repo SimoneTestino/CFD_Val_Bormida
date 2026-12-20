@@ -9,8 +9,8 @@ import re
 import sys
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[1]))
+HERE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(HERE.parents[1] / "scripts"))
 from volume import field
 
 STEP = 0.3

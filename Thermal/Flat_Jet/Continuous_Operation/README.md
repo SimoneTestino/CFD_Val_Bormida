@@ -22,11 +22,13 @@ Set `FOAM_BASHRC` to an OpenCFD v2512 installation containing the hotRoom tutori
 ./run.sh 294
 ./run.sh 300
 ./run.sh 306
-python fields.py
-python profiles.py
-python fields.py --vdb
+python scripts/fields.py
+python scripts/profiles.py
+python scripts/fields.py --vdb
 ```
 
-[Case generation](../case.py) · [Native-field extraction and diagnostics](fields.py) · [Results and hashes](assets/stability.json) · [3D field payload](assets/explorer.json). The web payload keeps every fluid cell at the native spacing. Values are encoded on common physical scales into 255 levels with a separate solid-cell marker. Native fields feed the optional OpenVDB export before quantisation. Both formats use consistent metre coordinates.
+For the optional Italian vertical sections, run `python scripts/figure.py` after the three simulations. The script writes `section-ambient-it.png` and `section-ambient-it.pdf` in this directory.
 
-The [Italian](assets/height-it.svg) and [English](assets/height-en.svg) profiles use the native 120 s marker, each cell centre and equal cell volumes, with Latin Modern typography. [Plot generator](profiles.py) · [Shared font configuration](../../../Climatology/Monthly_Regimes/Refinement/plot_typography.py). Matplotlib and TeX Live with Latin Modern fonts are required to rebuild the vector figures. `--runs` selects a native case directory and `--output` selects the plot directory. At 5.4 m downstream of the outlet centre the profile generator checks the pooled centroid against the independent two-column diagnostic for each ambient temperature.
+[Case generation](../scripts/case.py) · [Native-field extraction and diagnostics](scripts/fields.py) · [Results and hashes](assets/stability.json) · [3D field payload](assets/explorer.json). The web payload keeps every fluid cell at the native spacing. Values are encoded on common physical scales into 255 levels with a separate solid-cell marker. Native fields feed the optional OpenVDB export before quantisation. Both formats use consistent metre coordinates.
+
+The [Italian](assets/height-it.svg) and [English](assets/height-en.svg) profiles use the native 120 s marker, each cell centre and equal cell volumes, with Latin Modern typography. [Plot generator](scripts/profiles.py) · [Shared font configuration](../../../Climatology/Monthly_Regimes/Refinement/plot_typography.py). Matplotlib and TeX Live with Latin Modern fonts are required to rebuild the vector figures. `--runs` selects a native case directory and `--output` selects the plot directory. At 5.4 m downstream of the outlet centre the profile generator checks the pooled centroid against the independent two-column diagnostic for each ambient temperature.

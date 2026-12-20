@@ -13,11 +13,11 @@ OpenCFD OpenFOAM v2512 solves variable-density buoyant flow of an air surrogate 
 Source an OpenCFD v2512 environment. Give each run a fresh destination. The generator needs the Python standard library. The checker uses NumPy. The optional profiles use Matplotlib, TeX Live’s Latin Modern OpenType fonts and kpsewhich on PATH. The reference build used NumPy 2.5.5 and Matplotlib 3.11.2. The optional Blender scene uses the Blender version identified in the scene source.
 
 ```sh
-python case.py /path/to/cases/coarse --radial-cells 5 --duration 100
-python case.py /path/to/cases/fine --radial-cells 8 --duration 100
-python case.py /path/to/cases/isothermal --radial-cells 8 --duration 100 --isothermal
-python evaluate.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
-python figure.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
+python scripts/case.py /path/to/cases/coarse --radial-cells 5 --duration 100
+python scripts/case.py /path/to/cases/fine --radial-cells 8 --duration 100
+python scripts/case.py /path/to/cases/isothermal --radial-cells 8 --duration 100 --isothermal
+python scripts/evaluate.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
+python scripts/figure.py /path/to/cases/coarse /path/to/cases/fine /path/to/cases/isothermal /path/to/processed_data
 ```
 
 All three meshes passed checkMesh. The heated cases contain 3,050 and 7,808 cells, including five and eight across the outlet radius. The control keeps the geometry and exit velocity of the finer mesh and sets the outlet to the ambient 10 °C. Gas mass flow therefore differs between the heated and isothermal cases. The exported JSON retains native cell centres, node radii and heights, a mask for the solid, temperature in °C and the vertical velocity component in m/s. The 3D handbook view revolves the meridional geometry. Adjacent azimuths share the same solution. There are no independent data at different bearings.
@@ -44,10 +44,10 @@ Open [industrial-stack.blend](industrial-stack.blend) in Blender 5.2.1 to inspec
 To rebuild the scene from the fine-mesh export, run these commands from this directory after the numerical replay above, using the path to its generated `field.json`:
 
 ```sh
-blender -b -t 2 -P build_blender.py -- /path/to/processed_data/field.json industrial-stack.blend
-blender -b -t 2 industrial-stack.blend -P build_blender.py -- --verify /path/to/processed_data/field.json
+blender -b -t 2 -P scripts/build_blender.py -- /path/to/processed_data/field.json industrial-stack.blend
+blender -b -t 2 industrial-stack.blend -P scripts/build_blender.py -- --verify /path/to/processed_data/field.json
 ```
 
 ## Independent check of the operating day
 
-The `check_operating_day.py` script reconciles the tabulated and original editions of the Bolzano stack operating record. Run `python3 check_operating_day.py /path/to/series.zip /path/to/original.zip` with the two archives from the BTEX collection. Midnight is the end of the preceding half-hour. The script checks agreement of timestamp, discharge, temperature and reliability between both editions, then averages the 48 intervals covering 14 February 2017 local time. This gives a check of the nominal thermal inputs distinct from testing atmospheric dispersion. Download the source records under their stated CC BY-NC 4.0 licence. [Falocchi et al., stack operating record](https://doi.org/10.1594/PANGAEA.898756) · [BTEX collection](https://doi.org/10.1594/PANGAEA.898761)
+The `scripts/check_operating_day.py` script reconciles the tabulated and original editions of the Bolzano stack operating record. Run `python3 scripts/check_operating_day.py /path/to/series.zip /path/to/original.zip` with the two archives from the BTEX collection. Midnight is the end of the preceding half-hour. The script checks agreement of timestamp, discharge, temperature and reliability between both editions, then averages the 48 intervals covering 14 February 2017 local time. This gives a check of the nominal thermal inputs distinct from testing atmospheric dispersion. Download the source records under their stated CC BY-NC 4.0 licence. [Falocchi et al., stack operating record](https://doi.org/10.1594/PANGAEA.898756) · [BTEX collection](https://doi.org/10.1594/PANGAEA.898761)

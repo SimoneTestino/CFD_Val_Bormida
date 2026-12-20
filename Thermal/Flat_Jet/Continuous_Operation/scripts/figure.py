@@ -11,8 +11,8 @@ plt.rcParams.update({"text.usetex": True, "font.family":"serif", "font.serif":["
 from matplotlib.colors import LinearSegmentedColormap, PowerNorm
 from matplotlib.patches import Rectangle
 from matplotlib.ticker import FixedLocator
-HERE=Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parents[1]))
+HERE=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(HERE.parents[1] / "scripts"))
 from volume import field
 def figure():
     fig,axes=plt.subplots(1,3,figsize=(11.8,4.1),sharey=True)

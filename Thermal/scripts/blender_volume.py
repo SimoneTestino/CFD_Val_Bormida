@@ -5,7 +5,7 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-here=Path(__file__).resolve().parent
+here=Path(__file__).resolve().parents[1]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc=bpy.context.scene
 sc.name='Thermal convection | air | 0–40 s'

@@ -9,7 +9,7 @@ import numpy as np
 from skimage.measure import marching_cubes
 from solve import exact, GRIDS, U, YMAX, ZMAX
 
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 DISTANCES=(1,5,20,30,50)
 def field(path,shape):
     with (gzip.open(path,'rt') if path.suffix=='.gz' else path.open()) as handle:

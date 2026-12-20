@@ -9,8 +9,8 @@ import sys
 import numpy as np
 import openvdb as vdb
 
-ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT.parent / "scripts"))
 from volume import field, field_text
 
 

@@ -2,7 +2,7 @@
 from pathlib import Path
 import base64,hashlib,json
 import numpy as np
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 def check():
     d=json.loads((HERE/"assets/index.json").read_text())
     out={"solver":d["solver"],"cases":{}}

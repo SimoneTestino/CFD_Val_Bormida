@@ -20,8 +20,8 @@ Set WIND_PYTHON to a Python 3 interpreter with NumPy, SciPy and scikit-image, an
 ./run.sh solutions/coarse coarse
 ./run.sh solutions/medium medium
 ./run.sh solutions/fine fine
-"$WIND_PYTHON" verify.py solutions
-python figure.py
+"$WIND_PYTHON" scripts/verify.py solutions
+python scripts/figure.py
 ```
 
 The optional figure uses Matplotlib and the Latin Modern fonts through a local LaTeX installation. Figure labels and captions are provided in Italian and English.

@@ -10,10 +10,11 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 LAB = HERE.parents[2]
-sys.path.insert(0, str(LAB / "Thermal"))
+sys.path.insert(0, str(LAB / "Thermal/scripts"))
 for typography in (
+    LAB / "Publications/scripts",
     LAB / "Publications",
     LAB / "Climatology/Monthly_Regimes/Refinement",
 ):

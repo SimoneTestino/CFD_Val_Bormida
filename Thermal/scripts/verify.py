@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 import sys
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[1]
 paths = [Path(p) for p in sys.argv[1:]] or sorted((root/'references').glob('checks-*.json'))
 if not paths:
     raise ValueError('Provide a checks file')

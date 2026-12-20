@@ -4,7 +4,7 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
-BASE = Path(__file__).resolve().parent
+BASE = Path(__file__).resolve().parents[1]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 first = bpy.context.scene
 first.name = '01 · Air jet with buoyancy'

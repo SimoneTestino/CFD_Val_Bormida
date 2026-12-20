@@ -8,7 +8,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "Publications"))
+publications = Path(__file__).resolve().parents[3] / "Publications"
+typography = publications / "scripts"
+if not (typography / "plot_typography.py").is_file():
+    typography = publications
+sys.path.insert(0, str(typography))
 from plot_typography import apply
 from evaluate import field, solutions
 from case import HEIGHT

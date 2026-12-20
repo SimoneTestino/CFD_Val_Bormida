@@ -37,11 +37,11 @@ Richiesti OpenCFD OpenFOAM v2512, Python 3 con NumPy, i binding Python OpenVDB d
     ./run.sh gas-cases/W07-T312 0.15 active 6 --wind 0.7 --source-k 312 --tracer
     ./run.sh gas-cases/W12-T312 0.15 active 6 --wind 1.2 --source-k 312 --tracer
     ./run.sh gas-cases/W07-T300 0.15 active 6 --wind 0.7 --source-k 300 --tracer
-    python3 export.py
-    python3 explorer.py
-    python3 gas_volume.py
-    blender --background --python build_blender.py -- --gas --preview
-    python3 figures.py --video
+    python3 scripts/export.py
+    python3 scripts/explorer.py
+    python3 scripts/gas_volume.py
+    blender --background --python scripts/build_blender.py -- --gas --preview
+    python3 scripts/figures.py --video
 
 I controlli nei file checks.json e assets/audit.json riguardano mesh, completamento fino a 30 s, temperatura, tracciante, residuo di portata sulle sette superfici, picco del numero di Courant e scrittura dei campi. Ogni volume OpenVDB viene riletto e confrontato con le celle native. La verifica di ripetibilità dei due casi fini termici ha confrontato byte per byte T, U e φ a tutti i dieci istanti. La tabella pubblica arrotonda a 254 intervalli per campo. I controlli interni conservano la precisione del solver.
 

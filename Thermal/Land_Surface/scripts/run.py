@@ -3,7 +3,7 @@ from pathlib import Path
 import base64,hashlib,json,re,time
 import numpy as np
 from scipy import sparse
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 LAB=HERE.parents[1]
 OUT=HERE/"assets"
 FLOW=next(p for p in (LAB/"wind/basin_flow",LAB/"Geography/Basin_Flow") if (p/"terrain.npz").is_file())

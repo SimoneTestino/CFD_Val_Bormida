@@ -7,7 +7,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, LogNorm
 
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 plt.rcParams.update({'text.usetex':True,'font.family':'serif','font.serif':['Computer Modern Roman'],
     'text.latex.preamble':r'\usepackage[T1]{fontenc}\usepackage{lmodern}','text.color':'#332820','axes.labelcolor':'#332820',
     'axes.edgecolor':'#8c7966','xtick.color':'#46372b','ytick.color':'#46372b','axes.unicode_minus':False})

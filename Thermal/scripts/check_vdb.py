@@ -6,7 +6,7 @@ import numpy as np
 from volume import field
 import argparse
 cli=argparse.ArgumentParser(description=__doc__)
-cli.add_argument('--root',type=Path,default=Path(__file__).resolve().parent)
+cli.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[1])
 here=cli.parse_args().root
 case=here/'runs/cavity64'
 step=10/64;count=64*64*32

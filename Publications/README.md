@@ -49,7 +49,7 @@ For 2021–2025 the figure reuses the [monthly Dego–Girini observations and cl
 
 ## Continuous tracer in an idealised warm jet
 
-Four compressed native OpenFOAM fields suffice to reproduce the three profiles: the common cell centres and the final dimensionless marker for each inlet run. The generator verifies SHA-256 before reconstructing all three temporary case directories and calling the [native cross-section routine](../Thermal/Flat_Jet/Continuous_Operation/profiles.py). It checks the pooled tracer centroid at 5.4 m downstream against the independently recorded control section. The lateral coordinate in the original diagnostic is 10.5 m from the domain origin. The outlet centre is at 5.1 m. The [case setup and replay instructions](../Thermal/Flat_Jet/Continuous_Operation) describe the idealised domain and temperatures. The final fields are numerical outputs of this study.
+Four compressed native OpenFOAM fields suffice to reproduce the three profiles: the common cell centres and the final dimensionless marker for each inlet run. The generator verifies SHA-256 before reconstructing all three temporary case directories and calling the [native cross-section routine](../Thermal/Flat_Jet/Continuous_Operation/scripts/profiles.py). It checks the pooled tracer centroid at 5.4 m downstream against the independently recorded control section. The lateral coordinate in the original diagnostic is 10.5 m from the domain origin. The outlet centre is at 5.1 m. The [case setup and replay instructions](../Thermal/Flat_Jet/Continuous_Operation) describe the idealised domain and temperatures. The final fields are numerical outputs of this study.
 
 ## Handbook figure for the Bolzano rank comparisons
 

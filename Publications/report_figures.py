@@ -360,7 +360,7 @@ def wind(lang):
 def thermal(lang):
     en = lang == "en"
     folder = LAB / "Thermal/Flat_Jet/Continuous_Operation"
-    file = folder / "profiles.py"
+    file = folder / "scripts/profiles.py"
     spec = importlib.util.spec_from_file_location("continuous_jet_profiles", file)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)

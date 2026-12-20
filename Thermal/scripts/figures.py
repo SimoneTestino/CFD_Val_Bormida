@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, PowerNorm
 from volume import field
 
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 FIG=HERE/'figures'
 PALETTE=LinearSegmentedColormap.from_list('thermal',['#f6f7ee','#d7ecd2','#87c9b0','#338e86','#245867','#d96528','#f4be56'])
 TEXT={'it':('Convezione dell’aria','Volume di temperatura','Sezione verticale','Quota (m)','Temperatura sopra il fondo di 300 K (K)','OpenFOAM v2512  /  131.072 celle  /  pavimento riscaldato a 312 K','Prova in cavità chiusa. Il colore rende visibile il riscaldamento dell’aria.'),
