@@ -8,10 +8,10 @@ From the repository root, use a Python environment with the geographic dependenc
 
 ```sh
 python3 -m pip install -r Geography/requirements.txt
-python3 Geography/run.py capture Geography/snapshots/current
-python3 Geography/run.py build Geography/snapshots/current Geography/build/current
-python3 Geography/run.py satellite Geography/tiles Geography/imagery/current
-python3 Geography/verify.py Geography/build/current --imagery Geography/imagery/current
+python3 Geography/scripts/run.py capture Geography/snapshots/current
+python3 Geography/scripts/run.py build Geography/snapshots/current Geography/build/current
+python3 Geography/scripts/run.py satellite Geography/tiles Geography/imagery/current
+python3 Geography/scripts/verify.py Geography/build/current --imagery Geography/imagery/current
 ```
 
 The first command that contacts providers requests 28 public resources, including the national ISTAT 2021 locality ZIP (about 20 MiB), official municipal codes, ARPA Piemonte basin and WFD layers, Regione Liguria WFS river/water layers, and agency monitoring feeds. OMIRL uses its ten `/Omirl/rest/stations/{parameter}` endpoints for Pluvio, Termo, Idro, Vento, Igro, Elio, Radio, Press, Neve and Foglie. Station codes reconcile instruments across those inventories. Repeated coordinates must agree within the stated tolerance. The bundled five Ligurian NO₂ station summaries retain their November 2026 period each time. Current inventory timestamps are recorded independently, and raw capture hashes are checked at build time.
@@ -31,7 +31,7 @@ The satellite command requests 12 WMS image tiles from EOX, validates the respon
 
 ## Historical comparison
 
-The two December 2026 processing paths were checked independently. The 28 original source hashes in `sources.json` identify the historical inputs. With the original responses present under the declared filenames, run `python3 Geography/run.py build SNAPSHOT OUTPUT --frozen` and `python3 Geography/verify.py OUTPUT --historical`. This refuses any changed byte. Several live endpoints contain rolling observations, and WFS metadata may vary between requests. A fresh public download therefore cannot be assumed to reconstruct the historical bytes. The current acquisition and build are publicly runnable without the original archive.
+The two December 2026 processing paths were checked independently. The 28 original source hashes in `sources.json` identify the historical inputs. With the original responses present under the declared filenames, run `python3 Geography/scripts/run.py build SNAPSHOT OUTPUT --frozen` and `python3 Geography/scripts/verify.py OUTPUT --historical`. This refuses any changed byte. Several live endpoints contain rolling observations, and WFS metadata may vary between requests. A fresh public download therefore cannot be assumed to reconstruct the historical bytes. The current acquisition and build are publicly runnable without the original archive.
 
 The project freeze reproduced 86 station records, 446 ISTAT centres and nuclei, 84,875 residents in selected localities of 96 municipalities, and 24 regional WFD records. The 46 mapped wetted polygons produced 10,274 triangles. The context terrain contains 37,574 vertices and 37,131 quadrilaterals. The archived and freshly fetched Sentinel-2 captures yielded the same texture bytes during this verification. `reference.json` records hashes and counts for this comparison.
 

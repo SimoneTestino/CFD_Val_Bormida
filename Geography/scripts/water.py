@@ -4,7 +4,7 @@ import math,json
 import numpy as np
 from shapely import box,constrained_delaunay_triangles,segmentize
 from shapely.geometry import shape
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 def triangulate(out):
     infile=out/"Bormida_water_UTM32.geojson"
     doc=json.loads(infile.read_text())

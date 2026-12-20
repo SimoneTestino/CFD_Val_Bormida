@@ -36,6 +36,6 @@ def verify(data):
 
 if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('summary',type=Path,nargs='?',default=Path(__file__).with_name('station-summary.json'))
+    cli.add_argument('summary',type=Path,nargs='?',default=Path(__file__).resolve().parents[1] / 'station-summary.json')
     args=cli.parse_args()
     print(json.dumps(verify(json.loads(args.summary.read_bytes())),indent=2))

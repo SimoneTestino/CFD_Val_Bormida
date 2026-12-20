@@ -7,14 +7,14 @@ Can a single measured wind column recover the order of the concentrations observ
 Use Python 3.11 or later with NumPy, SciPy and pyproj (versions in the [project requirements](../../scripts/requirements.txt)). From the [PANGAEA collection](https://doi.org/10.1594/PANGAEA.898761), download the tab-delimited children as a ZIP named `series.zip` and the authors’ original files as `original.zip` in the same directory. The programs read both archives directly. Specify an output directory outside this checkout.
 
 ```sh
-python replay.py /path/to/archives /path/to/results
-python site_sensitivity.py /path/to/archives/series.zip /path/to/results
-python verify.py /path/to/results
+python scripts/replay.py /path/to/archives /path/to/results
+python scripts/site_sensitivity.py /path/to/archives/series.zip /path/to/results
+python scripts/verify.py /path/to/results
 ```
 
 `observational-replay.json` contains archive digests, the comparison between source editions, the two reference scores and all 24 campaign/parameter combinations. `results.json` contains the site-weighted comparisons. `verification.json` checks 176 coefficients with a second implementation using integer replication and unweighted Spearman correlation. Keep the generated sample-level CSV under the terms of the source dataset.
 
-To draw bilingual figures, install Matplotlib and the Latin Modern OpenType fonts from TeX Live, make `kpsewhich` available, and run `python figure.py /path/to/results` from this directory. The project’s plotting code is MIT-licensed. Reuse of measurements and associated figures follows the terms of each dataset.
+To draw bilingual figures, install Matplotlib and the Latin Modern OpenType fonts from TeX Live, make `kpsewhich` available, and run `python scripts/figure.py /path/to/results` from this directory. The project’s plotting code is MIT-licensed. Reuse of measurements and associated figures follows the terms of each dataset.
 
 ## Interpreting the ranks
 
@@ -26,4 +26,4 @@ Falocchi et al. provide the [experiment and instrumentation](https://doi.org/10.
 
 ## Timestamp precision
 
-The two editions share 79 site/device/time keys when both interval edges are compared to the minute. With the source seconds retained, 78 windows match exactly. One start differs by 21 seconds; three concentrations differ among the 78 exactly matched windows. The replay retains the tabular edition as its primary series. The exact_support field and the timing differences are separate from the historical minute-key fields. Run python -m unittest test_window_metadata here to check the metadata handling with synthetic records.
+The two editions share 79 site/device/time keys when both interval edges are compared to the minute. With the source seconds retained, 78 windows match exactly. One start differs by 21 seconds; three concentrations differ among the 78 exactly matched windows. The replay retains the tabular edition as its primary series. The exact_support field and the timing differences are separate from the historical minute-key fields. Run `python -m unittest discover -s scripts -p test_window_metadata.py -v` here to check the metadata handling with synthetic records.

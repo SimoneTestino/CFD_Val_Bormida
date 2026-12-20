@@ -15,8 +15,8 @@ The [layer-sums table](layer-sums.json) contains the twelve native field hashes 
 
 ## Reproduce the reported statistics
 
-Run `python3 derive.py` from this folder. It compares all four cases, three times and ten layers byte for byte with the published results. To write a fresh independent output, run `python3 derive.py --out my-profiles.json`. Python’s standard library is sufficient.
+Run `python3 scripts/derive.py` from this folder. It compares all four cases, three times and ten layers byte for byte with the published results. To write a fresh independent output, run `python3 scripts/derive.py --out my-profiles.json`. Python’s standard library is sufficient.
 
-The optional `reduce.py` requires NumPy and an existing archive of the original OpenFOAM cell fields and mesh points. Run `python3 reduce.py /path/to/archived/cases --out reduced.json` to audit the native field hashes, vertical spacing and input layer sums. This compact statistical release contains the horizontal reductions. The full model fields are outside the statistical release.
+The optional [reduction script](scripts/reduce.py) requires NumPy and an existing archive of the original OpenFOAM cell fields and mesh points. Run `python3 scripts/reduce.py /path/to/archived/cases --out reduced.json` to audit the native field hashes, vertical spacing and input layer sums. This compact statistical release contains the horizontal reductions. The full model fields are outside the statistical release.
 
 Sources are the project’s OpenCFD v2512 numerical experiments using the Regione Liguria 2023 DTM and observed wind sectors. [Terrain and monitoring data licences](../../DATA-LICENCES.md). These are independent numerical sensitivity tests with no site-specific source, exposure assessment or inferred thermal rise.

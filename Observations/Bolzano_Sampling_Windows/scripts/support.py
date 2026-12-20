@@ -16,9 +16,12 @@ from pathlib import Path
 import sys
 from zipfile import ZipFile
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(HERE.parent / "Bolzano_Thermal_Column"))
-from btex_table import DAY, LIMIT, load_table
+try:
+    from btex_table import DAY, LIMIT, load_table
+finally:
+    sys.path.pop(0)
 
 CET = timezone(timedelta(hours=1))
 UTC = timezone.utc

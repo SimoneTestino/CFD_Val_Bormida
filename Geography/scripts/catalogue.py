@@ -9,7 +9,7 @@ from shapely import contains_xy, prepare
 from shapely.geometry import shape, Point
 from pyproj import Transformer
 from pathlib import Path
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 config=json.loads((HERE/'sources.json').read_bytes())
 PARAMS=config['pi_params']
 OM_PARAMETERS=config['omirl_parameters']

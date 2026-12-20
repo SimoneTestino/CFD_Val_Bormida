@@ -5,7 +5,7 @@ import numpy as np
 import rasterio
 
 def export_geometry(output):
-    dem=Path(__file__).resolve().parents[1]/'data/processed_data/overview_100m.tif'
+    dem=Path(__file__).resolve().parents[2]/'data/processed_data/overview_100m.tif'
     stride=4
     with rasterio.open(dem) as ds:
         if ds.crs.to_epsg()!=32632 or ds.res!=(100,100):

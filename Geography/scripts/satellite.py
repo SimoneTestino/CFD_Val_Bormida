@@ -17,7 +17,7 @@ import rasterio
 from rasterio.transform import from_bounds
 from rasterio.warp import reproject, transform_bounds, Resampling
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 DEM = HERE.parent / 'data/processed_data/overview_100m.tif'
 URL = 'https://tiles.maps.eox.at/wms?'
 STEP = 25

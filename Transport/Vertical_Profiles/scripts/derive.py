@@ -3,7 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 
 def derive(data):
     dz=data["vertical_step_m"]

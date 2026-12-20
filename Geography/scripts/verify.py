@@ -16,7 +16,7 @@ if __name__=='__main__':
     cli.add_argument('--imagery',type=Path)
     cli.add_argument('--historical',action='store_true')
     args=cli.parse_args();out=args.build
-    ref=read(Path(__file__).with_name('reference.json'))
+    ref=read(Path(__file__).resolve().parents[1] / 'reference.json')
     catalogue=read(out/'territory.json');study=catalogue['study']
     assert len({point['id'] for point in catalogue['settlements']})==study['settlementCount']
     assert sum(point['population'] for point in catalogue['settlements'])==study['settlementPopulation']
