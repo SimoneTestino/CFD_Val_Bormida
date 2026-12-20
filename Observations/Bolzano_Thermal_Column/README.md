@@ -9,9 +9,9 @@ Use OpenCFD v2512 with `blockMesh`, `checkMesh` and `laplacianFoam`, Python 3.11
 ```sh
 export FOAM_BASHRC=/path/to/OpenFOAM-v2512/etc/bashrc
 export BTEX_PYTHON=/path/to/venv/bin/python
-./run.sh /path/to/series.zip /path/to/cases
-"$BTEX_PYTHON" verify.py /path/to/series.zip /path/to/cases
-python figure.py /path/to/cases /path/to/figures
+./scripts/run.sh /path/to/series.zip /path/to/cases
+"$BTEX_PYTHON" scripts/verify.py /path/to/series.zip /path/to/cases
+python scripts/figure.py /path/to/cases /path/to/figures
 ```
 
 The comparison file records the source digests and thermal errors for both periods, plus independent historical tracer persistence controls. The verifier checks the native temperature fields against a tridiagonal finite-volume solution and an analytical sine-wave decay. Absolute time follows the authors' local clock. Scientific context and instruments are described in [Falocchi et al. (2020)](https://doi.org/10.5194/essd-12-277-2020).

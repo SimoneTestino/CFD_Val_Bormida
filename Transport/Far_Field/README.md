@@ -17,9 +17,9 @@ All three grids conserve the cross-sectional integral to within 6.85 × 10⁻⁹
 Set WIND_PYTHON to a Python 3 interpreter with NumPy, SciPy and scikit-image, and FOAM_BASHRC to the OpenCFD v2512 environment. Use a fresh destination for each job. Allow approximately 0.9 GB for the native outputs. The snapshots may include other post-processing fields written by the installed version.
 
 ```sh
-./run.sh solutions/coarse coarse
-./run.sh solutions/medium medium
-./run.sh solutions/fine fine
+./scripts/run.sh solutions/coarse coarse
+./scripts/run.sh solutions/medium medium
+./scripts/run.sh solutions/fine fine
 "$WIND_PYTHON" scripts/verify.py solutions
 python scripts/figure.py
 ```

@@ -41,10 +41,10 @@ Use Python 3.10+ and a NumPy installation. Source the OpenCFD v2512 environment 
 export FOAM_BASHRC=/path/to/OpenFOAM-v2512/etc/bashrc
 export NUMPY_PYTHON=/path/to/python-with-numpy
 terrain=data/ferrania-grade-10m.npz
-./run.sh runs/flat4 coarse 1000
-./run.sh runs/flat6 base 1200
-./run.sh runs/terrain4 coarse 1000 "$terrain"
-./run.sh runs/terrain6 base 1200 "$terrain"
+./scripts/run.sh runs/flat4 coarse 1000
+./scripts/run.sh runs/flat6 base 1200
+./scripts/run.sh runs/terrain4 coarse 1000 "$terrain"
+./scripts/run.sh runs/terrain6 base 1200 "$terrain"
 "$NUMPY_PYTHON" scripts/check.py runs/flat4 runs/flat6 processed_data/flat
 "$NUMPY_PYTHON" scripts/check.py runs/terrain4 runs/terrain6 processed_data/ferrania
 "$NUMPY_PYTHON" scripts/compare.py processed_data/flat/checks.json processed_data/ferrania/checks.json processed_data/comparison.json

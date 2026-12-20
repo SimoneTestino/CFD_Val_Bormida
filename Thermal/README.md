@@ -9,14 +9,14 @@ This exercise uses the installed OpenCFD v2512 `hotRoom` tutorial for `buoyantBo
 Set `FOAM_BASHRC` to the installed v2512 `etc/bashrc`. From this directory use:
 
 ```sh
-./run.sh runs/cavity32 32
+./scripts/run.sh runs/cavity32 32
 python3 scripts/volume.py runs/cavity32 checks
 python3 scripts/verify.py checks/checks-32.json
 ```
 
 The optional mesh sizes 48 and 64 use the same domain and heated area. The three grids contain 16,384, 55,296 and 131,072 cells. The solver limits the Courant number to 0.4; the highest observed values across the reference runs were 0.0844, 0.1321, and 0.1713. Recorded temperatures and velocities are cell-centred. For the finest grid at 40 s, maximum air temperature is 301.817 K and the highest cell centre with excess above 0.1 K is 1.953 m. These values depend on grid, time and threshold.
 
-`scripts/volume.py` requires NumPy. Its optional `--vdb` switch additionally requires Python bindings for OpenVDB. To reconstruct the illustrated case, run `./run.sh runs/cavity64 64` and `python3 scripts/volume.py runs/cavity64 volume --vdb`, then `mkdir -p checks && cp volume/checks-64.json checks/`; then run `blender --background --factory-startup --python scripts/blender_volume.py -- --render`. Keep the resulting scene beside the `volume/` sequence. `scripts/figures.py` reads the native 64-grid fields and rendered frames, and writes Italian and English figures and videos; it additionally requires Matplotlib, Pillow and an `ffmpeg` executable. For a numerical check alone, run the three commands above with an empty case directory.
+`scripts/volume.py` requires NumPy. Its optional `--vdb` switch additionally requires Python bindings for OpenVDB. To reconstruct the illustrated case, run `./scripts/run.sh runs/cavity64 64` and `python3 scripts/volume.py runs/cavity64 volume --vdb`, then `mkdir -p checks && cp volume/checks-64.json checks/`; then run `blender --background --factory-startup --python scripts/blender_volume.py -- --render`. Keep the resulting scene beside the `volume/` sequence. `scripts/figures.py` reads the native 64-grid fields and rendered frames, and writes Italian and English figures and videos; it additionally requires Matplotlib, Pillow and an `ffmpeg` executable. For a numerical check alone, run the three commands above with an empty case directory.
 
 The volume displays the computed temperature excess of ordinary air. Its optical opacity is a rendering choice. This box has no atmospheric wind, stack, pollutant source, combustion or deposition. It provides a reproducible convection exercise and has no site-specific interpretation.
 

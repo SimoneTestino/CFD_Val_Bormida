@@ -17,7 +17,7 @@ import sys
 from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(HERE.parent / "Bolzano_Thermal_Column"))
+sys.path.insert(0, str(HERE.parent / "Bolzano_Thermal_Column/scripts"))
 try:
     from btex_table import DAY, LIMIT, load_table
 finally:

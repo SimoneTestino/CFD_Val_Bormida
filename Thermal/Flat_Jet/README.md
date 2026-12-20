@@ -29,14 +29,14 @@ La quota dipende anche dalle condizioni al contorno. Nella verifica a passo 0,30
 Richiesti OpenCFD OpenFOAM v2512, Python 3 con NumPy, i binding Python OpenVDB di Blender, e Matplotlib/FFmpeg per le figure. Dalla cartella di questo file impostare FOAM_BASHRC al percorso etc/bashrc dell’installazione. Ogni comando di calcolo richiede una nuova destinazione.
 
     mkdir -p cases gas-cases
-    ./run.sh cases/coarse-active 0.30 active
-    ./run.sh cases/fine-active 0.15 active
-    ./run.sh cases/fine-passive 0.15 passive
-    ./run.sh cases/coarse-tall 0.30 active 12
-    ./run.sh gas-cases/W04-T312 0.15 active 6 --wind 0.4 --source-k 312 --tracer
-    ./run.sh gas-cases/W07-T312 0.15 active 6 --wind 0.7 --source-k 312 --tracer
-    ./run.sh gas-cases/W12-T312 0.15 active 6 --wind 1.2 --source-k 312 --tracer
-    ./run.sh gas-cases/W07-T300 0.15 active 6 --wind 0.7 --source-k 300 --tracer
+    ./scripts/run.sh cases/coarse-active 0.30 active
+    ./scripts/run.sh cases/fine-active 0.15 active
+    ./scripts/run.sh cases/fine-passive 0.15 passive
+    ./scripts/run.sh cases/coarse-tall 0.30 active 12
+    ./scripts/run.sh gas-cases/W04-T312 0.15 active 6 --wind 0.4 --source-k 312 --tracer
+    ./scripts/run.sh gas-cases/W07-T312 0.15 active 6 --wind 0.7 --source-k 312 --tracer
+    ./scripts/run.sh gas-cases/W12-T312 0.15 active 6 --wind 1.2 --source-k 312 --tracer
+    ./scripts/run.sh gas-cases/W07-T300 0.15 active 6 --wind 0.7 --source-k 300 --tracer
     python3 scripts/export.py
     python3 scripts/explorer.py
     python3 scripts/gas_volume.py

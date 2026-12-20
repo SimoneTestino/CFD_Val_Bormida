@@ -12,7 +12,7 @@ L’orizzonte è un transitorio di mezz’ora. Il campo potenziale e la chiusura
 
 Ricostruire il vento di bacino con lo script della sua directory. Impostare `FOAM_BASHRC` alla distribuzione OpenCFD v2512 e usare Python con NumPy e SciPy.
 
-    bash geometry.sh
+    bash scripts/geometry.sh
     OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 python3 scripts/run.py
     python3 scripts/verify.py
 

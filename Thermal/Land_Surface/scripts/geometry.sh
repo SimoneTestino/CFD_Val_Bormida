@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-base=$(cd "$(dirname "$0")" && pwd)
+base=$(cd "$(dirname "$0")/.." && pwd)
 flow="$base/../../wind/basin_flow/native"
 if [ ! -d "$flow" ]; then flow="$base/../../Geography/Basin_Flow/native"; fi
 test -f "$flow/0/phi"

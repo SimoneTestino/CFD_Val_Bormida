@@ -19,9 +19,9 @@ The solver ran to 120 s with a continuously imposed inlet. To check whether the 
 Set `FOAM_BASHRC` to an OpenCFD v2512 installation containing the hotRoom tutorial. Run in fresh case directories. Python with NumPy exports the 3D arrays and checks the raw fields. Adding `--vdb` requires Python OpenVDB bindings.
 
 ```sh
-./run.sh 294
-./run.sh 300
-./run.sh 306
+./scripts/run.sh 294
+./scripts/run.sh 300
+./scripts/run.sh 306
 python scripts/fields.py
 python scripts/profiles.py
 python scripts/fields.py --vdb
