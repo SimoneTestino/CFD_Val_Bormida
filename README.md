@@ -10,6 +10,8 @@ Bragno is closer to Ferrania. Yet in the [two twelve-hour experiments](Transport
 
 **One day can change the comparison.** At Bragno the Cengio release gives the larger daily mean on 5, 6 and 7 December under both reconstructions. The Ferrania release on 8 December contributes enough to reverse the four-day mean. The [hourly comparison](Transport/Coastal_December/Transient/Continuous/TIMING_RESULTS.md) shows how the result changes when the observation window moves.
 
+**How typical were those winds?** The wind at Cadibona reached at least 5 m/s during 84 of 96 hours, compared with about 45% of the preceding December–November year. [Compare the wind distributions at 19 masts](Transport/Coastal_December/Transient/Continuous/CALENDAR_RESULTS.md).
+
 Wind speed matters most here when ventilation is weak. Across six days, the reconstruction using earlier local observations detects just [**one of 68 calm hours at Mazzucca**](Transport/Coastal_December/Transient/Continuous/Mazzucca/), where readings were withheld. Its absolute speed error sums to **52%** of the observed speed sum. The experiment can test transport sensitivity. Estimating future annual concentrations or health effects would require additional evidence.
 
 ## Reproduce the comparisons
