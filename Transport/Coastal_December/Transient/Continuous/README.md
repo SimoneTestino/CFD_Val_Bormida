@@ -19,6 +19,8 @@ The [daily contributions](TIMING_RESULTS.md) show how much depends on **8 Decemb
 
 [Comparison with a year of measured winds](CALENDAR_RESULTS.md) · In the four-day block, wind at Cadibona reached 5 m/s in 84 of 96 hours. Over the reference year it did so in 3,978 of 8,760. At Dego, the most conspicuous difference is in the origin of the wind. These conditions limit any extrapolation from the simulated days.
 
+[Paired station records](COINCIDENCE_RESULTS.md) · On three occasions, the wind at the pass stayed at or above 5 m/s while Mazzucca recorded calm conditions. Both reconstructions missed all 31 calm hours in those spells.
+
 Read the [signed differences and mass budgets](data/assessment.json), the [hourly records](data/runs/) and the [interactive reconstruction](https://colivingliguria.pages.dev/library/environment/incinerator/quality?lang=en#hourly-flight). The map shows tracer present at the **end** of the selected hour, the table the **mean during** that hour. A streamline shows the horizontal wind in the first model layer. A volume can persist from earlier winds and pass through other layers.
 
 ## What did the wind instruments actually see?
