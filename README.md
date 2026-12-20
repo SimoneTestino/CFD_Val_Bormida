@@ -1,13 +1,24 @@
 # Atmospheric dispersion in Val Bormida
 
-How would a hypothetical stack at Ferrania or Cengio affect what the air-quality stations in Cairo Montenotte measure? This repository contains the terrain reconstruction, wind observations, OpenFOAM cases and tracer calculations behind the [technical handbook](https://colivingliguria.pages.dev/library/environment/incinerator/handbook?lang=en). Explore the [interactive station comparison](https://colivingliguria.pages.dev/library/environment/incinerator/quality?lang=en#terrain-scenarios) to see how the results depend on the assumed site and wind regime.
+How much can the choice of site change which monitoring station a plume reaches? We reconstruct the wind over the valley and the Ligurian coast, then release the same passive tracer at Ferrania and Cengio in separate OpenFOAM calculations. Both sites and the stack are study assumptions.
 
-The wind can reverse which of the two sources gives the larger tracer response at Bragno. The station is nearer to Ferrania, yet Cengio produces the larger response there on 5 December. The comparison reverses on 8 December. Matching local winds remains difficult. A reconstruction using the preceding hour identifies only one of 26 calms at Dego over four observation periods. Treat the results as conditional transport tests. The study cannot establish a future annual concentration or a health effect.
+[Explore the air quality study](https://colivingliguria.pages.dev/library/environment/incinerator/quality?lang=en) · [Read the technical notebook](https://colivingliguria.pages.dev/library/environment/incinerator/handbook?lang=en) · [Quaderno in italiano](https://colivingliguria.pages.dev/library/environment/incinerator/handbook?lang=it) · [Open the Blender example](Publications/Ferrania_Crosswind_Figure/)
+
+## What changes with the wind
+
+Bragno is closer to Ferrania. Yet in the [two twelve-hour experiments](Transport/Coastal_December/Transient/), the larger contribution at Bragno comes from Cengio on 5 December 2026 and Ferrania on 8 December. The [continuous run](Transport/Coastal_December/Transient/Continuous/) allows earlier emissions to stay in the valley. Over the same final 96 hours, the two wind reconstructions agree on which site contributes more at Bragno and disagree at Mazzucca.
+
+Wind speed matters most here when ventilation is weak. Across six days, the reconstruction using earlier local observations detects just **one of 68 calm hours at Mazzucca**, where readings were withheld. Its absolute speed error sums to **52%** of the observed speed sum. The experiment can test transport sensitivity. Estimating future annual concentrations or health effects would require additional evidence.
+
+## Reproduce the comparisons
+
+Start with the [offline verification](scripts/) of the frozen inputs and 1,350 model vectors. Each study below lists its own inputs, assumptions, commands and checks. The [six-day station comparison](Transport/Coastal_December/Transient/Continuous/MATCHED.md) explains how the simulated tracer and the observed nitrogen oxides are put on the same mass and time basis.
 
 | To investigate | Start here |
 | --- | --- |
 | Can a station be reproduced without its current reading? | [576 hours at three stations](Transport/Coastal_December/Transient/Assimilation/) · [288 further hours](Transport/Coastal_December/Transient/Assimilation/Post_Projection/) · [43 terrain surveys](Transport/Coastal_December/Transient/Assimilation/Exposure/) |
 | Does the nearer site always give the higher response? | [Changing winds over twelve hours](Transport/Coastal_December/Transient/) · [Cell size and sampling](Transport/Coastal_December/Transient/TERRAIN_TEST.md) |
+| How sensitive are the results to the grid? | [Terrain and transport at 1,000, 250 and 125 metres](Transport/Coastal_December/Transient/Nested/) |
 | What does 1.27% mean at Bragno? | [Measured NOₓ and simulated tracer](Transport/Coastal_December/Transient/Nitrogen/) |
 | Can this approach find a real plume? | [Bolzano, two measured releases](Observations/Bolzano_Transport/) · [Effect of extending the terrain](Observations/Bolzano_Transport/BOUNDARY.md) |
 | When were local benzene concentrations higher? | [Paired hours at Cairo](Observations/Cairo_Stations/Wind_Pairing/) · [Annual background and health guidance](Observations/Cairo_Stations/Annual_Context/) |

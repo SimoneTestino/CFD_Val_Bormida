@@ -13,7 +13,7 @@ This baseline reconstructs two source-free neutral wind scenarios over a 30 × 3
 
 ## Reproduce the baseline
 
-Use Python 3.13 and the versions in `scripts/requirements.txt`. Run these commands from the Val_Bormida project root:
+Use Python 3.13 and the versions in `scripts/requirements.txt`. Run these commands from the CFD_Val_Bormida project root:
 
 ```sh
 python3 -m venv .venv

@@ -24,7 +24,7 @@ The recorded OPAS stream is first-level data from [ARPAL through ISPRA, station 
 
 ## Reproduce
 
-After [the parent atmospheric experiment](../) and [the additional controls](../Post_Projection/) set `project` to the Val_Bormida repository directory, `cache` to the weather cache, `stage` to the parent assimilation working directory and `NATIVE` to the original native solver workspace. This run uses the installed solver for the direct checks. It requires the ICON inputs and earlier pressure projections.
+After [the parent atmospheric experiment](../) and [the additional controls](../Post_Projection/) set `project` to the CFD_Val_Bormida repository directory, `cache` to the weather cache, `stage` to the parent assimilation working directory and `NATIVE` to the original native solver workspace. This run uses the installed solver for the direct checks. It requires the ICON inputs and earlier pressure projections.
 
 ```sh
 python scripts/mast.py "$project" "$cache/icon" "$stage/post" "$NATIVE"

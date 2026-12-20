@@ -4,7 +4,7 @@ The processing window covers Liguria and Piemonte. The [ARPA Piemonte second-lev
 
 ## Run with current public services
 
-From the repository’s `OpenFOAM_CFD/Val_Bormida` directory use a Python environment with the geographic dependencies and choose new output directories:
+From the repository root, use a Python environment with the geographic dependencies and choose new output directories:
 
 ```sh
 python3 -m pip install -r Geography/requirements.txt

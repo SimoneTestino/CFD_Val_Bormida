@@ -72,7 +72,7 @@ The maximum absolute imbalance of the four primary unit releases is below 5.13 Ã
 
 ## Reproduce the check
 
-Use the full Val_Bormida checkout. Set `PROJECT` to that directory, `NATIVE` to the working directory created by the original coastal replay and `WORK` to a new scratch directory. Build the published OpenFOAM v2512 solvers, including the version of `valleyTransport` supporting `lidDiffusivityFraction`. Set `OUT` to a new output directory. Python needs NumPy, SciPy, pyproj, Pillow and scikit-image.
+Use the full CFD_Val_Bormida checkout. Set `PROJECT` to that directory, `NATIVE` to the working directory created by the original coastal replay and `WORK` to a new scratch directory. Build the published OpenFOAM v2512 solvers, including the version of `valleyTransport` supporting `lidDiffusivityFraction`. Set `OUT` to a new output directory. Python needs NumPy, SciPy, pyproj, Pillow and scikit-image.
 
 ```sh
 ROOT="$PROJECT/Transport/Coastal_December"

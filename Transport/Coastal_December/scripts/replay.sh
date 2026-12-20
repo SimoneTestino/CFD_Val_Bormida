@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run against a full Val_Bormida checkout and the extracted WRF snapshots.
+# Run against a full CFD_Val_Bormida checkout and the extracted WRF snapshots.
 set -euo pipefail
 if [[ $# != 4 ]]; then
     echo "Usage: replay.sh VAL_BORMIDA_PROJECT WRF_NPZ_DIRECTORY NEW_WORK_DIRECTORY OUTPUT_DIRECTORY" >&2

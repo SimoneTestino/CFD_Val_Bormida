@@ -40,7 +40,7 @@ The Dego estimate falls within 20% for 5,073 of 8,735 hours with positive observ
 
 ## Replication
 
-Run `python3 scripts/check.py` here for offline cross-checks of the derived tables. Recreating the primary panel requires Python 3.11+, NumPy, SciPy, pyproj, requests, fsspec with HTTP support and omfiles 1.2.0. The optional weak-flow extension requires LightGBM 4.6.0. Use a disposable cache outside the checkout. The project root in this example is Val_Bormida.
+Run `python3 scripts/check.py` here for offline cross-checks of the derived tables. Recreating the primary panel requires Python 3.11+, NumPy, SciPy, pyproj, requests, fsspec with HTTP support and omfiles 1.2.0. The optional weak-flow extension requires LightGBM 4.6.0. Use a disposable cache outside the checkout. The project root in this example is CFD_Val_Bormida.
 
 ```sh
 PROJECT=$(cd ../../../../.. && pwd)

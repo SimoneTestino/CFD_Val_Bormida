@@ -7,7 +7,7 @@ import re
 
 from network import STEPS, TARGET, cached, digest, location, pair, read, save
 
-# Station coordinates match data/processed_data/stations.json in Val_Bormida.
+# Station coordinates match data/processed_data/stations.json in CFD_Val_Bormida.
 OPAS = {
     "1043": ("SV-MAZZUCCA-MONTENOTTE", 8.28381, 44.38325),
     "1044": ("SV-BRAGNO-MONTENOTTE", 8.29868, 44.37495),

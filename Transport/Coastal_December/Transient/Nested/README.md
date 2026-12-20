@@ -40,7 +40,7 @@ For the terrain, the [survey](data/survey.json) records the source windows, grid
 
 ## Recompute within a separate working copy
 
-First reproduce the [regional replay](../#reproduce-the-fields) through the wind sequences, tracer histories and terrain comparison using OpenFOAM v2512. Keep the two matched wind sequences and native cases. Run the following in a disposable copy of this directory so the original receipts stay available for comparison. The project root is `Val_Bormida`. Use absolute paths throughout.
+First reproduce the [regional replay](../#reproduce-the-fields) through the wind sequences, tracer histories and terrain comparison using OpenFOAM v2512. Keep the two matched wind sequences and native cases. Run the following in a disposable copy of this directory so the original receipts stay available for comparison. The project root is `CFD_Val_Bormida`. Use absolute paths throughout.
 
 ```sh
 mkdir -p "$work/nested" "$work/traces"

@@ -41,7 +41,7 @@ To reconstruct the WRF array independently, run `python "$W/scripts/surface_arch
 
 ## Reproduce the inputs and station checks
 
-Run these commands from the Val_Bormida project root with Python, NumPy, h5py, SciPy, pyproj, certifi and curl. Set WORK to a writable working directory. Two compressed native crops, 97 small station-vector records and source receipts are distributed in this directory's data folder.
+Run these commands from the CFD_Val_Bormida project root with Python, NumPy, h5py, SciPy, pyproj, certifi and curl. Set WORK to a writable working directory. Two compressed native crops, 97 small station-vector records and source receipts are distributed in this directory's data folder.
 
 ```sh
 WRF=Transport/Coastal_December/WRF
@@ -101,7 +101,7 @@ The score uses the arithmetic mean of the two endpoint speeds and a speed-weight
 
 The [frozen ICON endpoints](data/icon-november-input.json) are credited to ItaliaMeteo–ARPAE via Open-Meteo under [CC BY 4.0](https://open-meteo.com/en/terms). The hourly observations come from [ARPAL / OMIRL, Regione Liguria](https://ambientepub.regione.liguria.it/SiraQualMeteo/script/PubAccessoDatiMeteo.asp). The extracts are retrieved directly from the provider. The regional adapter checks each source receipt, interval, quality flag and footer. A second retrieval returned identical hashes for the three observed series and the compact ICON snapshot. [Project data licences](../../../DATA-LICENCES.md)
 
-From the Val_Bormida project root, reproduce this monthly check independently of the December WRF downloads. The second command compares the result byte for byte with the published scores.
+From the CFD_Val_Bormida project root, reproduce this monthly check independently of the December WRF downloads. The second command compares the result byte for byte with the published scores.
 
 ```sh
 WRF=Transport/Coastal_December/WRF

@@ -26,7 +26,7 @@ Montenotte Inferiore was warmer than Ferrania in 8 of 81 calm hours at Dego and 
 
 ## Reproduce
 
-Run `python3 scripts/check.py` for a dependency-free check of the committed summaries. For a full rerun, follow the [ICON input procedure](../../../WRF/Verification/ICON/), including the warm-up months. Use its cache as `ICON`, the absolute Val_Bormida repository directory as `PROJECT`, and two empty directories as `TEMP_DIR` and `WORK_DIR`. Use the same libraries, including LightGBM 4.6.0. Checksums cover the exact input revision and floating-point estimates. A provider revision or numerical-library change requires investigation.
+Run `python3 scripts/check.py` for a dependency-free check of the committed summaries. For a full rerun, follow the [ICON input procedure](../../../WRF/Verification/ICON/), including the warm-up months. Use its cache as `ICON`, the absolute CFD_Val_Bormida repository directory as `PROJECT`, and two empty directories as `TEMP_DIR` and `WORK_DIR`. Use the same libraries, including LightGBM 4.6.0. Checksums cover the exact input revision and floating-point estimates. A provider revision or numerical-library change requires investigation.
 
 ```sh
 export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1

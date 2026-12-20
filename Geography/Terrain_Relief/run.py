@@ -25,7 +25,7 @@ def source_bytes(folder, filename, download):
         request = urllib.request.Request(
             BASE + filename,
             headers={
-                "User-Agent": "ValBormida-TerrainRelief/1.0 (+https://github.com/SimoneTestino/Academia)"
+                "User-Agent": "ValBormida-TerrainRelief/1.0 (+https://github.com/SimoneTestino/CFD_Val_Bormida)"
             },
         )
         with urllib.request.urlopen(request, timeout=60) as response:

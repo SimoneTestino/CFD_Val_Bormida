@@ -40,7 +40,7 @@ NMAE is 100 times the sum of absolute speed errors divided by the sum of observe
 
 ## Replay
 
-Run from the public Val_Bormida project root with Python, pyproj, NumPy, SciPy and curl. Set WORK to a writable directory. The OMIRL command reuses the roster frozen at capture. An empty cache downloads the 19 exports. A populated cache rechecks receipts and decodes the archived exports. Add `--discover` only to audit a fresh station catalogue separately.
+Run from the public CFD_Val_Bormida project root with Python, pyproj, NumPy, SciPy and curl. Set WORK to a writable directory. The OMIRL command reuses the roster frozen at capture. An empty cache downloads the 19 exports. A populated cache rechecks receipts and decodes the archived exports. Add `--discover` only to audit a fresh station catalogue separately.
 
 ```sh
 COASTAL=Transport/Coastal_December
@@ -79,7 +79,7 @@ Use accepted UTC hourly readings of both temperatures, speeds and prevailing bea
 
 In November, even restricting Dego to speeds from 0.5 to below 2 m/s, separation averages 97.5° against 47.6°. It is larger with a warmer Stella on 19 of 23 comparable days. For January that contrast weakens to 83.4° against 68.7° and 12 of 20 days. Temperature differences, time of day and wind exposure can covary. A mechanism involving decoupled valley flow remains plausible and unproven. Testing it requires vertical observations and new episodes. These results do not alter any of the twelve tracer fields.
 
-To repeat the check from the Val_Bormida project root, choose a new local cache. The script reuses the [screen-temperature adapter](../../../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts/temperature_sources.py) and the wind adapter, validates station identities, checksums, units and flags, and writes aggregate diagnostics. The December temperature query requests a full calendar month and uses only the four stated dates. Later archive revisions may alter the source files.
+To repeat the check from the CFD_Val_Bormida project root, choose a new local cache. The script reuses the [screen-temperature adapter](../../../../Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts/temperature_sources.py) and the wind adapter, validates station identities, checksums, units and flags, and writes aggregate diagnostics. The December temperature query requests a full calendar month and uses only the four stated dates. Later archive revisions may alter the source files.
 
 ```sh
 NETWORK=Transport/Coastal_December/WRF/Network
