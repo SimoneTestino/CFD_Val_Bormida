@@ -27,13 +27,27 @@ We inject a passive tracer at 1 g/s under the same release-height convention. Ea
 
 A and B use the same parent relief. C and D share the finer smoothing scale. On the first date the response shrinks by a factor of about 21 from A to D. On the second date it grows. Neither ranking by distance nor a universal multiplier captures the change. The absolute values have yet to converge. The [full comparison](data/tracer-scores.json) also carries different source footprints, point cells and neighbourhoods. These local runs leave the regional solution unchanged.
 
+## Why the estimate moves
+
+On each grid we repeated both plume calculations with the same wind at every cell face. We changed how the tracer crosses a face, how often the solver updates the cells, or both. The [test design](NUMERICS.md) fixes the two episodes in advance of these 288 additional hourly solves. We chose the larger signal on each date after looking at the earlier study.
+
+| Episode at Bragno | 250 m grid C, upwind | 250 m grid C, blended | 125 m grid D, upwind | 125 m grid D, blended |
+| --- | ---: | ---: | ---: | ---: |
+| 5 December, Cengio | 0.004216 | 0.001523 | 0.001242 | 0.000458 |
+| 8 December, Ferrania | 0.25325 | 0.27708 | 0.27839 | 0.29463 |
+
+The units, square and averaging period match the table above. At a 60 s step, replacing half the upwind flux with limited linear transport shifts C towards the original D estimate in both episodes. D also moves. The gap between grids narrows by 64% on 5 December and 30% on 8 December. Halving the time step to 30 s changes any of these square means by less than 0.000006 µg/m³ across all four grids and preserves the sign of each grid contrast. The remaining sensitivity involves the path through the mesh and the way the solver spreads material across it. These cases do not establish which estimate is physically closer to the truth.
+
+The [machine-readable comparison](data/numerics.json) includes the four combinations, their interaction, budgets and other sampling areas at seven receptors. It withholds ratios for denominators below 0.001 µg/m³ per g/s.
+
 ## Inspect the saved runs
 
-From this directory use Python with NumPy, SciPy and rasterio as in the [parent study](../). These checks work offline with the versioned inputs. They verify the original receipts, sample times, station IDs, wind handoff and 336 hourly tracer steps. They do not run the solver.
+From this directory use Python with NumPy, SciPy and rasterio as in the [parent study](../). These checks work offline with the versioned inputs. They verify the original receipts, sample times, station IDs, wind handoff and 336 original hourly tracer steps plus 288 paired checks. They do not run the solver.
 
 ```sh
 python scripts/verify_wind.py
 python scripts/verify_tracer.py
+python scripts/score_numerics.py
 ```
 
 For the terrain, the [survey](data/survey.json) records the source windows, grid checksums, valid pixels, weighting and gap treatment. Regional DTM services in Liguria and Piemonte supply 5 m heights. For gaps we use Copernicus DEM GLO-30, a surface model. The [exposure study](../Assimilation/Exposure/) documents the services. The archived 125 and 250 m files are processed ground elevations. Check them against the server with `python scripts/surface.py "$terrain_cache" --fetch` in an empty writable cache. Provider changes can prevent a byte match.
@@ -50,6 +64,8 @@ python scripts/verify_wind.py --reference --project "$project" --native "$NATIVE
 python scripts/verify_wind.py
 python scripts/local_flow.py "$project" "$NATIVE" "$wrf" "$CONDITIONED" "$work/nested" "$STATIONS" --tracer
 python scripts/verify_tracer.py
+python scripts/flux_test.py "$project" "$NATIVE" "$wrf" "$CONDITIONED" "$work/nested" "$STATIONS"
+python scripts/score_numerics.py
 ```
 
 Each case uses the same archived atmospheric input before pressure projection. The local calculation repeats the projection inside a different horizontal domain. It therefore tests a one-way change in resolution, with no feedback to the coastal calculation. The grid assertions deliberately reject different fluxes, locations or timestamps. The fixed source footprint distributes injected mass across smaller cells. Compact-source trials place it in a single horizontal cell.

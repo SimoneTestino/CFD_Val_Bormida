@@ -1,0 +1,95 @@
+{
+  "quantity": "annual_NOx_mass",
+  "operator": [
+    {
+      "year": 2021,
+      "phase_as_printed": "Fumi di combustione",
+      "coal_t": 513440,
+      "factor_kg_per_t_coal": "0.82",
+      "ap42_t": "421",
+      "measurements_and_estimates_t": "172.8",
+      "printed_percent": 41
+    },
+    {
+      "year": 2022,
+      "phase_as_printed": null,
+      "coal_t": 518143,
+      "factor_kg_per_t_coal": "0.82",
+      "ap42_t": "425",
+      "measurements_and_estimates_t": "179.07",
+      "printed_percent": 42
+    },
+    {
+      "year": 2023,
+      "phase_as_printed": "Fumi di combustione",
+      "coal_t": 501593,
+      "factor_kg_per_t_coal": "0.82",
+      "ap42_t": "411.31",
+      "measurements_and_estimates_t": "450.51",
+      "printed_percent": 110
+    },
+    {
+      "year": 2024,
+      "phase_as_printed": "Fumi di combustione",
+      "coal_t": 489641,
+      "factor_kg_per_t_coal": "0.82",
+      "ap42_t": "401.51",
+      "measurements_and_estimates_t": "240.62",
+      "printed_percent": 60
+    },
+    {
+      "year": 2025,
+      "phase_as_printed": "Fumi di combustione (1)",
+      "coal_t": 439570,
+      "factor_kg_per_t_coal": "0.82",
+      "ap42_t": "360.45",
+      "measurements_and_estimates_t": "137.02",
+      "printed_percent": 38
+    }
+  ],
+  "modena": [
+    {
+      "year": 2022,
+      "waste_t": 205046,
+      "nox_as_no2_kg": 59275
+    },
+    {
+      "year": 2023,
+      "waste_t": 215927,
+      "nox_as_no2_kg": 62404
+    }
+  ],
+  "eprtr_mirror": {
+    "cairo_id": "IT.CAED/170142003.FACILITY",
+    "modena_id": "IT.CAED/411222010.FACILITY",
+    "medium": "AIR",
+    "pollutant": "Nitrogen oxides (NOX)",
+    "unit": "kg/year",
+    "records": [
+      {
+        "year": 2021,
+        "cairo_kg": 233400,
+        "italy_main_activity_1d_kg": 233400,
+        "modena_kg": null
+      },
+      {
+        "year": 2022,
+        "cairo_kg": 196335,
+        "italy_main_activity_1d_kg": 196335,
+        "modena_kg": null
+      },
+      {
+        "year": 2023,
+        "cairo_kg": 106940,
+        "italy_main_activity_1d_kg": 106940,
+        "modena_kg": null
+      },
+      {
+        "year": 2024,
+        "cairo_kg": 240614,
+        "italy_main_activity_1d_kg": 240614,
+        "modena_kg": null
+      }
+    ]
+  }
+}

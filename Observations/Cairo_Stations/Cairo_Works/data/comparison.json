@@ -1,0 +1,63 @@
+{
+  "scope": "Annual NOx accounting cross-check. Source boundaries and conventions differ.",
+  "status": "Unreconciled. Do not use for a substitution balance, a dispersion source term or an exposure estimate.",
+  "null_meaning": "Outside the selected series or no published row in the checked edition. Never zero.",
+  "operator_minus_eprtr_kg": "Signed bookkeeping difference only. Positive means the operator column is larger.",
+  "rows": [
+    {
+      "year": 2021,
+      "source": "cairo-2021.pdf",
+      "ap42_rebuilt_t": "421.02080",
+      "ap42_printed_t": "421",
+      "operator_measurements_and_estimates_t": "172.8",
+      "operator_to_printed_factor_percent": 41,
+      "eprtr_cairo_mirror_t": "233.400",
+      "operator_minus_eprtr_kg": -60600,
+      "modena_arpae_t_as_no2": null
+    },
+    {
+      "year": 2022,
+      "source": "cairo-2022.pdf",
+      "ap42_rebuilt_t": "424.87726",
+      "ap42_printed_t": "425",
+      "operator_measurements_and_estimates_t": "179.07",
+      "operator_to_printed_factor_percent": 42,
+      "eprtr_cairo_mirror_t": "196.335",
+      "operator_minus_eprtr_kg": -17265,
+      "modena_arpae_t_as_no2": "59.275"
+    },
+    {
+      "year": 2023,
+      "source": "cairo-2023.pdf",
+      "ap42_rebuilt_t": "411.30626",
+      "ap42_printed_t": "411.31",
+      "operator_measurements_and_estimates_t": "450.51",
+      "operator_to_printed_factor_percent": 110,
+      "eprtr_cairo_mirror_t": "106.940",
+      "operator_minus_eprtr_kg": 343570,
+      "modena_arpae_t_as_no2": "62.404"
+    },
+    {
+      "year": 2024,
+      "source": "cairo-2024.pdf",
+      "ap42_rebuilt_t": "401.50562",
+      "ap42_printed_t": "401.51",
+      "operator_measurements_and_estimates_t": "240.62",
+      "operator_to_printed_factor_percent": 60,
+      "eprtr_cairo_mirror_t": "240.614",
+      "operator_minus_eprtr_kg": 6,
+      "modena_arpae_t_as_no2": null
+    },
+    {
+      "year": 2025,
+      "source": "cairo-2025.pdf",
+      "ap42_rebuilt_t": "360.44740",
+      "ap42_printed_t": "360.45",
+      "operator_measurements_and_estimates_t": "137.02",
+      "operator_to_printed_factor_percent": 38,
+      "eprtr_cairo_mirror_t": null,
+      "operator_minus_eprtr_kg": null,
+      "modena_arpae_t_as_no2": null
+    }
+  ]
+}

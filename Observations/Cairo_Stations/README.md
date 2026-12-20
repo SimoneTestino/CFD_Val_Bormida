@@ -4,6 +4,8 @@ Start with the [existing annual concentrations and health benchmarks](Annual_Con
 
 The observed series and two independent checks support the annual comparison for Bragno (OPAS 1044), Mazzucca (1043) and Villa Sanguinetti (1187).
 
+For annual emissions by an industrial source, see [the comparison of three inventories at Cairo](Cairo_Works/). Emissions at a stack and concentrations measured by a station have different units, locations and meanings.
+
 ## Rebuild annual air-quality observations
 
 The catalogue covers 2017–2025. Retrieve the two reports and regional ZIP listed in `annual-inputs.json` into a working directory using the exact file names and SHA-256 digests in that manifest. The dated `region-2025.json` contains a transcription of selected plotted values with their one-based PDF pages. It is an input you can check against the regional report. Then use Python 3.10+ and Poppler:

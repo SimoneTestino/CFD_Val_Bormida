@@ -1,0 +1,129 @@
+{
+  "period": "2021-2025",
+  "publisher_indexes": {
+    "savona": "https://www.provincia.savona.it/impianti/impianto-autorizzato-aia/italiana-coke-srl",
+    "modena": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari",
+    "eea": "https://www.eea.europa.eu/en/datahub/datahubitem-view/9405f714-8015-4b5b-a63c-280b82861b3d",
+    "reporting": "https://eur-lex.europa.eu/eli/reg/2006/166/oj/eng"
+  },
+  "reports": {
+    "cairo-2021.pdf": {
+      "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/ITALIANA%20COKE_Relazione%20Autocontrolli_2021.pdf",
+      "sha256": "4e9eec6f89e931032ca8933405337663f0f750b3699f8b5e05ef1108f4b5183a",
+      "bytes": 1948169,
+      "notes": 11,
+      "nox": 12,
+      "coal": 13,
+      "raster": {
+        "width": 994,
+        "height": 466,
+        "rgb_sha256": "76adf123d3e59bc418851df8f779831e09ba95fb94f72c395ffeb0ad8bb31d15",
+        "bounds": [
+          162,
+          365,
+          992,
+          384
+        ]
+      }
+    },
+    "cairo-2022.pdf": {
+      "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-2022-italianacoke.pdf",
+      "sha256": "e9d5c58b19aed51c1a7b42ed6d2b99e285d2314b425379848aa7e04904640d28",
+      "bytes": 1604652,
+      "notes": 11,
+      "nox": 12,
+      "coal": 13
+    },
+    "cairo-2023.pdf": {
+      "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-italianacoke-2023.pdf",
+      "sha256": "88e5026032e46e4880b305dd819f60a9258b357e6f38238a917fa67fdce0c307",
+      "bytes": 1602221,
+      "notes": 11,
+      "nox": 12,
+      "coal": 13
+    },
+    "cairo-2024.pdf": {
+      "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/report-autocontrolli-2024.pdf",
+      "sha256": "e1a498be5ade85c01416271108065a77716fff9a53115a5a03a1fc913ff77dd3",
+      "bytes": 3583038,
+      "notes": 14,
+      "nox": 15,
+      "coal": 17,
+      "raster": {
+        "width": 1010,
+        "height": 500,
+        "rgb_sha256": "9b3abc45374457074e419cd458ea817517b4ac6a97a54f41c635931a80b227d0",
+        "bounds": [
+          162,
+          399,
+          1005,
+          418
+        ]
+      }
+    },
+    "cairo-2025.pdf": {
+      "url": "https://www.provincia.savona.it/sites/default/files/allegati/ippc/documenti-autocontrolli/itcoke_report2025.pdf",
+      "sha256": "e1d815853d93165f4aef06a450413fd35e7530b6dd88dd0d828a5352f73a2512",
+      "bytes": 2393315,
+      "notes": 15,
+      "nox": 16,
+      "coal": 17
+    },
+    "modena-2022.pdf": {
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari/inceneritore-modena-sintesi-dati-di-funzionamento-e-attivita-di-controllo-2022-2.pdf",
+      "sha256": "6f05dd1b1bb99ce7627c6430553a0cb00cfaa0ec6cb1ef955755aa7c86f202ea",
+      "bytes": 817417,
+      "basis": 9,
+      "history": 11,
+      "totals": 12
+    },
+    "modena-2023.pdf": {
+      "url": "https://www.arpae.it/it/il-territorio/modena/report-a-modena/rifiuti/inceneritore-di-via-cavazza-monitoraggio-ambientale-report-vari/sintesidatifunzionamentoecontrolloinceneritore2023",
+      "sha256": "a14e74deaae5020b1781e0698bd3a3c316c16468b4d9cda1548de45f88300d53",
+      "bytes": 959642,
+      "basis": 9,
+      "history": 11,
+      "totals": 12
+    }
+  },
+  "eea_v16_mirror": {
+    "metadata-v16.pdf": {
+      "url": "https://huggingface.co/datasets/cassini-team-todo/eea-industrial-emissions/resolve/b207268849951e756d4f39569982e7f943a05aba/tabular/EEA_Industrial_Reporting_Metadata_v16.pdf",
+      "bytes": 1426051,
+      "sha256": "c0a4324a5576f44ec71a5f5d22ec8bc1e52f6ab9ea666359f74d7c4a850cb9c4",
+      "pages": [
+        8,
+        22,
+        36
+      ]
+    },
+    "air-activities.csv": {
+      "url": "https://huggingface.co/datasets/cassini-team-todo/eea-industrial-emissions/resolve/b207268849951e756d4f39569982e7f943a05aba/tabular/F1_3_Air_Releases_AnnexIActivity.csv",
+      "bytes": 6807231,
+      "sha256": "ba594665e56843d5c18c4ce9c03b8702a70a3621da7eff449ba6dc48ca35c24e"
+    },
+    "air-selected.csv": {
+      "url": "https://huggingface.co/datasets/cassini-team-todo/eea-industrial-emissions/resolve/b207268849951e756d4f39569982e7f943a05aba/tabular/F1_4_Air_Releases_Facilities.csv",
+      "bytes": 72647827,
+      "sha256": "a286f27365b133d9e67ced94074529452c2d86dbd2e240db67b54122e8bcafa8",
+      "selected": {
+        "bytes": 14546,
+        "sha256": "ae7a018d32eb31324209af312c58e52b968fd4a5499ebd646d6c411ef8e4397f"
+      }
+    }
+  },
+  "eea_site_map": {
+    "url": "https://air.discomap.eea.europa.eu/arcgis/rest/services/Air/IED_SiteMap/MapServer/0/query?geometry=8.20,44.36,8.35,44.45&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&f=json",
+    "retrieved_utc": "2026-12-20",
+    "snapshot_sha256": "fa2778345deffbf829579e052c20f8833c6a8b55ab07b501ad8d44480f9745f9",
+    "fields_checked": [
+      "countryCode",
+      "InspireSiteId",
+      "Site_reporting_year",
+      "nFacilities",
+      "nInstallations",
+      "eprtr_AnnexIActivity",
+      "pollutants"
+    ]
+  }
+}
