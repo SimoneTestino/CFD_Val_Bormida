@@ -5,8 +5,8 @@ For each ten-minute interval on 14 February 2017, estimate the east and north wi
 Download the [PANGAEA collection of Falocchi et al.](https://doi.org/10.1594/PANGAEA.898761) as `series.zip` (tab-delimited child datasets) and `original.zip` (authors’ original files) to a common directory. Python 3.11+ and its standard library suffice. Choose an existing output directory.
 
 ```sh
-python compare.py /path/to/archives /path/to/processed_data/comparison.json
-python verify.py /path/to/archives /path/to/processed_data/comparison.json /path/to/processed_data/verification.json
+python scripts/compare.py /path/to/archives /path/to/processed_data/comparison.json
+python scripts/verify.py /path/to/archives /path/to/processed_data/comparison.json /path/to/processed_data/verification.json
 ```
 
 There are 1,726 usable station–interval pairs across 12 stations and 144 ten-minute intervals. The pooled vector RMSE is 2.179 m/s with one neighbour and 2.041 m/s with three. At eight stations the three-neighbour estimate gives the lower site RMSE. The comparison JSON records coverage, archive member digests, aggregate and per-station scores. The verifier reconstructs vectors independently from the original author file and checks 28 aggregate and station scores. This test measures one day of surface wind interpolation.

@@ -77,7 +77,7 @@ def build(source, dest):
                 if sym=="C6H6": # The archive labels benzene mg/m3; keep as-is only in the raw-indicator export.
                     continue
                 add(IDS[r["cod_ubic"]], sym,"annual_mean",int(r["anno"]),float(r["valore_format"]),UNITS[r["sigla_mis"]],"archive",None)
-    region = json.loads((Path(__file__).with_name("region-2025.json")).read_text())
+    region = json.loads((Path(__file__).resolve().parents[1] / "region-2025.json").read_text())
     for item in region:
         for station,v in item["stations"].items():
             add(station,item["pollutant"],item["metric"],2025,v,item["unit"],"region",item["page"])

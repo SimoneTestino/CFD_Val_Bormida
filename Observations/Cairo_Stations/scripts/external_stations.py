@@ -14,7 +14,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 PORTAL = 'https://aria.ambiente.piemonte.it/ariaweb/'
 MEASURES = PORTAL + 'ariaws/rest/getRilevamenti?offset=0&limit=1000'
 ANNUAL = PORTAL + 'awws/airdbService/reports/yearly/{}/004201.800'

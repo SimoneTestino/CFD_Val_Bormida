@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 MONTH_ROWS = {"NOx": "NOx", "SOx": "SO2", "dust": "Polveri", "CO": "CO"}
 ANNUAL_ROWS = {"NOx": "Ossidi di Azoto", "SOx": "Ossidi di Zolfo", "dust": "Polveri", "CO": "Monossido di Carbonio"}
 

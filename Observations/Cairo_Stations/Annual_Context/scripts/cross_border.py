@@ -9,7 +9,7 @@ import json
 
 REPORT = "https://www.arpa.piemonte.it/media/10087"
 HASH = "4e97eaf140b5ed0051cec12a1808c44dba7cc2f0b33b8e1c45010c203753f072"
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def read_page(path, number):

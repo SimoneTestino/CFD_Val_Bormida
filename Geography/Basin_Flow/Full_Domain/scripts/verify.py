@@ -8,9 +8,9 @@ import sys
 
 import numpy as np
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 # Reuse the solver-specific reader in the parent directory when called as a script.
-sys.path.insert(0, str(HERE.parent))
+sys.path.insert(0, str(HERE.parent / "scripts"))
 from view import native_field  # noqa: E402
 
 

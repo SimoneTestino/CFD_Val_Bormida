@@ -11,10 +11,10 @@ The integrator follows the reconstructed native U vectors in both directions. Ea
 From the basin_flow directory, first build the original January case in native/ using its documented workflow. Point FOAM_BASHRC and WIND_PYTHON to the OpenFOAM and Python installations. The February run uses the verified January mesh, with a separate case directory and U field.
 
 ```sh
-python Full_Domain/export.py --case native --output Full_Domain/generated
-python Contrasting_Winds/forcing.py
+python Full_Domain/scripts/export.py --case native --output Full_Domain/generated
+python Contrasting_Winds/scripts/forcing.py
 ./run.sh Contrasting_Winds/native Contrasting_Winds/forcing.json --result Contrasting_Winds/result.json --mesh native/constant/polyMesh
-python Contrasting_Winds/trajectories.py --output Contrasting_Winds/generated
+python Contrasting_Winds/scripts/trajectories.py --output Contrasting_Winds/generated
 ```
 
 The generated `view.json` stores the February path coordinates and speeds. A [compact copy](view.json) is provided for inspection without OpenFOAM. The January paths come from the full-domain export. Compare `generated/verification.json` with the [reference segment and speed checks](verification.json). [February solver record](result.json) · [ARPAL-derived forcing](forcing.json).
@@ -25,4 +25,4 @@ The two fields capture terrain deflection in a simplified inviscid model. Region
 
 For each of eight seed heights from 30 to 1,000 m above local model ground, the streamline integration uses the same 64 horizontally distributed start points and the native velocity of the selected hour. Streamlines can change height after they leave their seed. A level selection changes the traced trajectories. The 24-line cartographic subset is taken from the same level. Station elevations and instrument-height metadata are kept separate from model ground elevation.
 
-To regenerate the eight height levels after reproducing both native fields, run `python Contrasting_Winds/height_atlas.py --output Contrasting_Winds/generated`. Compare the generated `height-verification.json` with the [reference digest and checks](height-verification.json). The [public station coordinates](stations.json) locate the inlet at Colle di Cadibona and the comparison station at Dego–Girini. Station elevation and the model ground are distinct. Anemometer heights are unverified.
+To regenerate the eight height levels after reproducing both native fields, run `python Contrasting_Winds/scripts/height_atlas.py --output Contrasting_Winds/generated`. Compare the generated `height-verification.json` with the [reference digest and checks](height-verification.json). The [public station coordinates](stations.json) locate the inlet at Colle di Cadibona and the comparison station at Dego–Girini. Station elevation and the model ground are distinct. Anemometer heights are unverified.

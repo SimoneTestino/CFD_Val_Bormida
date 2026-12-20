@@ -5,7 +5,7 @@ from pathlib import Path
 
 from pyproj import Transformer
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 CAIRO = {"1043", "1044", "1187"}
 
 

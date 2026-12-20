@@ -12,7 +12,7 @@ from matplotlib.ticker import MultipleLocator, FuncFormatter
 
 import sys
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "Publications"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "Publications/scripts"))
 from plot_typography import apply
 
 apply()

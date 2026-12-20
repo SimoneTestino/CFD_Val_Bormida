@@ -8,7 +8,7 @@ import math
 import argparse
 import json
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 CAIRO = ("Bragno", "Mazzucca", "Villa Sanguinetti")
 
 

@@ -24,7 +24,7 @@ from matplotlib.patches import Rectangle
 import numpy as np
 import rasterio
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 LAB = HERE.parent
 sys.path.insert(0, str(LAB / "Climatology/Monthly_Regimes/Refinement"))
 from plot_typography import apply

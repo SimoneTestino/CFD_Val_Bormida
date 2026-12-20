@@ -16,9 +16,9 @@ The four inputs in this directory are sufficient to recreate the scene, camera-d
 
 ```sh
 python3 -m pip install numpy scipy Pillow
-python3 verify_inputs.py
-blender --factory-startup --disable-autoexec -b -t 3 --python-exit-code 1 -P render.py
-python3 compose.py
+python3 scripts/verify_inputs.py
+blender --factory-startup --disable-autoexec -b -t 3 --python-exit-code 1 -P scripts/render.py
+python3 scripts/compose.py
 ```
 
 Open `build/val-bormida-industrial-study.jpg` to see the result. The terminal and `build/figure-receipt.json` report the source checksum, camera registration, visible thermal-pixel count and file hash. Denoising, Blender and JPEG implementations can introduce small cross-platform differences. Four input hashes are portable. The projection check requires that the scalar field and Blender agree on the outlet location to within 0.02 pixel. The field checks compare centreline and off-axis temperatures and verify that samples beyond the domain contribute zero.

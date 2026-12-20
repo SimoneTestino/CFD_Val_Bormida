@@ -79,7 +79,7 @@ def activate(project):
     sys.path[:0] = [
         str(project / "scripts"),
         str(project / SCENE / "scripts"),
-        str(project / "Observations/Bolzano_Weather_Holdout"),
+        str(project / "Observations/Bolzano_Weather_Holdout/scripts"),
         str(project / "Observations/Bolzano_Replay/scripts"),
         str(project / "Observations/Bolzano_Sampling_Windows/scripts"),
         str(coast / "Transient" / "scripts"),

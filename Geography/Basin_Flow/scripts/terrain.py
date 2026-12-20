@@ -12,7 +12,7 @@ from rasterio.transform import from_origin
 from rasterio.warp import reproject, Resampling
 from scipy.ndimage import gaussian_filter
 
-HERE=Path(__file__).resolve().parent
+HERE=Path(__file__).resolve().parents[1]
 WEST,SOUTH,EAST,NORTH=380000,4855000,501000,4985000
 STEP=500
 AFFINE=from_origin(WEST-STEP/2,NORTH+STEP/2,STEP,STEP)

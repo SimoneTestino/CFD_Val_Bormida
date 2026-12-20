@@ -13,7 +13,7 @@ from pyproj import Transformer
 import rasterio
 from rasterio.merge import merge
 
-SOURCE = Path(__file__).parent / "Report_Inputs/sources.json"
+SOURCE = Path(__file__).resolve().parents[1] / "Report_Inputs/sources.json"
 NODATA = -9999.0
 
 

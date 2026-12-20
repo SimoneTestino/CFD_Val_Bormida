@@ -8,8 +8,8 @@ Use the Python environment and OpenCFD v2512 installation described in the paren
 
 ```sh
 ./run.sh native forcing.json
-python Full_Domain/export.py --case native --output Full_Domain/generated
-python Full_Domain/verify.py --case native --output Full_Domain/generated
+python Full_Domain/scripts/export.py --case native --output Full_Domain/generated
+python Full_Domain/scripts/verify.py --case native --output Full_Domain/generated
 ```
 
 The reference replay used NumPy 2.5.5, SciPy 1.18.1, PyProj 3.8.0, Rasterio 1.5.2 and Shapely 2.2.0.

@@ -6,15 +6,15 @@ The following tools reproduce the complementary checks in the notebook and the f
 
 ## Ferrania tracer columns for 5 and 8 December
 
-The two-panel report plate shows the thermal-reference results for Ferrania at 08:00 UTC on 5 December and 11:00 UTC on 8 December. Both maps use the same logarithmic colour scale in s/m². Each contour follows the original 61 × 61 terrain vertices. The [plot source](valley_report_figure.py) reads the [two archived columns](../Transport/December_Valley/data/) and reconstructs the ground from the public 100 m elevation raster using the original wind-mesh builder and its December filter.
+The two-panel report plate shows the thermal-reference results for Ferrania at 08:00 UTC on 5 December and 11:00 UTC on 8 December. Both maps use the same logarithmic colour scale in s/m². Each contour follows the original 61 × 61 terrain vertices. The [plot source](scripts/valley_report_figure.py) reads the [two archived columns](../Transport/December_Valley/data/) and reconstructs the ground from the public 100 m elevation raster using the original wind-mesh builder and its December filter.
 
 From this directory, with Matplotlib, TeX Live Latin Modern, `kpsewhich` and the [mesh-builder dependencies](../scripts/requirements.txt) installed, run
 
 ```bash
-python3 valley_report_figure.py --case-root ../Transport/December_Valley --output-dir /tmp/valley-report
+python3 scripts/valley_report_figure.py --case-root ../Transport/December_Valley --output-dir /tmp/valley-report
 ```
 
-The output files are `valley-columns-it.pdf` and `valley-columns-en.pdf`. If a regenerated native wind mesh is available, pass `--terrain-mesh /path/to/mesh_input.npz` to read its ground vertices directly. The shared [Latin Modern plot settings](plot_typography.py) apply to both editions.
+The output files are `valley-columns-it.pdf` and `valley-columns-en.pdf`. If a regenerated native wind mesh is available, pass `--terrain-mesh /path/to/mesh_input.npz` to read its ground vertices directly. The shared [Latin Modern plot settings](scripts/plot_typography.py) apply to both editions.
 
 ## Render the figures
 
@@ -22,8 +22,8 @@ Run the following from this directory. The reference build used Python 3.13, Num
 
 ```sh
 python -m pip install numpy==2.5.5 matplotlib==3.11.2 rasterio==1.5.2
-python report_figures.py --lang it --output /tmp/val-bormida-report
-python report_figures.py --lang en --output /tmp/val-bormida-report
+python scripts/report_figures.py --lang it --output /tmp/val-bormida-report
+python scripts/report_figures.py --lang en --output /tmp/val-bormida-report
 python -m json.tool /tmp/val-bormida-report/verification.json
 python -m json.tool /tmp/val-bormida-report/verification-en.json
 ```
@@ -40,7 +40,7 @@ For independent reprocessing, obtain the sixteen accepted DTM tiles listed under
 
 ```sh
 python -m pip install pyproj
-python rebuild_height_inputs.py --pst /path/to/MASE_PST_DTM_1m_accepted.zip --output /tmp/bormida-height-inputs
+python scripts/rebuild_height_inputs.py --pst /path/to/MASE_PST_DTM_1m_accepted.zip --output /tmp/bormida-height-inputs
 ```
 
 ## Monthly winds and local measurements
@@ -53,7 +53,7 @@ Four compressed native OpenFOAM fields suffice to reproduce the three profiles: 
 
 ## Handbook figure for the Bolzano rank comparisons
 
-After running the [Bolzano replay and site-sensitivity analysis](../Observations/Bolzano_Replay/), run `python validation_figures.py /path/to/processed_data/results.json /path/to/figures`. This reconstructs the two transparent figures in the Italian and English handbook using six aggregate coefficients and the same Latin Modern fonts as the report.
+After running the [Bolzano replay and site-sensitivity analysis](../Observations/Bolzano_Replay/), run `python scripts/validation_figures.py /path/to/processed_data/results.json /path/to/figures`. This reconstructs the two transparent figures in the Italian and English handbook using six aggregate coefficients and the same Latin Modern fonts as the report.
 
 ## Handbook wind evaluation
 

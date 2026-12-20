@@ -8,7 +8,7 @@ import numpy as np
 from PIL import Image
 from scipy.interpolate import RegularGridInterpolator
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 BUILD = HERE / "build"
 camera = json.loads((BUILD / "camera.json").read_text())
 source = HERE / "data/thermal-field.json"

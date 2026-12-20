@@ -14,7 +14,7 @@ import sys
 import numpy as np
 
 def prepare(basin, case, output):
-    sys.path.insert(0,str(basin))
+    sys.path.insert(0,str(basin / "scripts"))
     from view import native_field
     height, velocity, raw = native_field(case)
     velocity_hash=hashlib.sha256(raw).hexdigest()
@@ -78,7 +78,7 @@ def prepare(basin, case, output):
     print(len(tracks),"crossings of the oblique coastal frame",velocity_hash)
 
 if __name__=="__main__":
-    root=Path(__file__).resolve().parent
+    root=Path(__file__).resolve().parents[1]
     parser=ArgumentParser(description=__doc__)
     parser.add_argument("--basin",type=Path,default=root.parent)
     parser.add_argument("--case",type=Path)

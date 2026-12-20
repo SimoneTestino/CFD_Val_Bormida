@@ -8,9 +8,9 @@ import sys
 import numpy as np
 from pyproj import Proj
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 BASIN = HERE.parent
-sys.path.insert(0, str(BASIN / "Full_Domain"))
+sys.path.insert(0, str(BASIN / "Full_Domain/scripts"))
 import export
 from forcing import forcing
 

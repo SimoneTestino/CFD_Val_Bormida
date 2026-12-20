@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-here = Path(__file__).resolve().parent
+here = Path(__file__).resolve().parents[1]
 receipt = json.loads((here / "inputs.json").read_text())
 for name, expected in receipt["packed_inputs_sha256"].items():
     path = here / "data" / name

@@ -112,7 +112,7 @@ def render(case_root, output_dir, mesh_input=None):
 
 
 if __name__ == "__main__":
-    here = Path(__file__).resolve().parent
+    here = Path(__file__).resolve().parents[1]
     case_roots = (
         here.parent / "transport/december_valley",
         here.parent / "Transport/December_Valley",

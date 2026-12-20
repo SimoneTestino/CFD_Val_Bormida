@@ -8,7 +8,7 @@ import re
 import subprocess
 import sys
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 
 
 def extract(path, page):
@@ -20,7 +20,7 @@ def extract(path, page):
 
 
 def verify(directory):
-    sys.path.insert(0, str(HERE.parent))
+    sys.path.insert(0, str(HERE.parent / "scripts"))
     from annual import read_report
 
     meta = HERE.parent / "annual-inputs.json"

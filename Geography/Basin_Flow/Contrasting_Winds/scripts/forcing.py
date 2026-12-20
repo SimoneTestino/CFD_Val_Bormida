@@ -3,7 +3,7 @@
 from pathlib import Path
 import json
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 BASIN = HERE.parent
 CLIMATOLOGY = Path("Climatology/Monthly_Regimes/monthly-regimes.json")
 MONTHLY = next(

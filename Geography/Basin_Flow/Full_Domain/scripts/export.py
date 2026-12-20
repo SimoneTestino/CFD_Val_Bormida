@@ -14,10 +14,10 @@ from shapely.geometry import shape
 from shapely import transform
 from shapely.ops import unary_union
 
-OUTPUT = Path(__file__).resolve().parent
+OUTPUT = Path(__file__).resolve().parents[1]
 PARENT = OUTPUT.parent
 # Reuse the solver-specific reader in the parent directory when called as a script.
-sys.path.insert(0, str(PARENT))
+sys.path.insert(0, str(PARENT / "scripts"))
 from view import LAYER_CENTRES, native_field  # noqa: E402
 from solve import TOP  # noqa: E402
 from terrain import EAST, NORTH, SOUTH, STEP, WEST  # noqa: E402
@@ -291,7 +291,7 @@ def main():
         "source_sha256": {
             k: digest(f)
             for k, f in {
-                "native_field_interpolator": PARENT / "view.py",
+                "native_field_interpolator": PARENT / "scripts/view.py",
                 "native_result": PARENT / "result.json",
                 "geographic_controls": controls_path,
                 "hydrographic_reference": dividers_path,

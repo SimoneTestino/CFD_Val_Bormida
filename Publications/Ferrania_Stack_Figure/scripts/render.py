@@ -7,7 +7,7 @@ import numpy as np
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 INPUTS = HERE / "data"
 BUILD = HERE / "build"
 BUILD.mkdir(exist_ok=True)

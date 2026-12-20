@@ -8,14 +8,16 @@ The native checkMesh passes. The log reports continuity error 1.41 × 10⁻¹² 
 
 ## Reproduce
 
-Use the Python dependencies for terrain and regional wind plus Shapely 2.1 or later. Set FOAM_BASHRC and WIND_PYTHON as in the main backend. The frozen terrain and forcing are included. terrain.py optionally reacquires the source tiles and rebuilds the terrain.
+Use the Python dependencies for terrain and regional wind plus Shapely 2.1 or later. Set FOAM_BASHRC and WIND_PYTHON as in the main backend. The frozen terrain and forcing are included. scripts/terrain.py optionally reacquires the source tiles and rebuilds the terrain.
 
 ```sh
-python terrain.py raw-glo90
+python scripts/terrain.py raw-glo90
 ./run.sh native forcing.json
-python view.py native ARPA_Bormida_Orba.geojson
-python overview_paths.py view.json
+python scripts/view.py native ARPA_Bormida_Orba.geojson
+python scripts/overview_paths.py view.json
 ```
+
+To regenerate the cover paths from a verified field, run `python Cover/scripts/prepare_cover_wind.py --case native --output /tmp/cover-streamlines.json` from this directory. The [cover script](Cover/scripts/prepare_cover_wind.py) checks the velocity hash before sampling.
 
 The opening 3D view selects 44 of the 440 exported streamlines. The selection favours paths that traverse previously under-represented 2 km map cells. Together the selected paths visit 627 of the 689 cells crossed by any path. This count describes the cartographic sample and carries no meteorological or exposure weighting. The command above prints the original zero-based path indices and the velocity-field digest. All 440 paths remain available in the viewer.
 

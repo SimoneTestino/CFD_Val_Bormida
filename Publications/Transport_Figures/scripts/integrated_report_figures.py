@@ -2,6 +2,7 @@
 
 from pathlib import Path
 import argparse
+import sys
 import hashlib
 import json
 from datetime import datetime, timezone
@@ -15,7 +16,11 @@ from matplotlib.colors import LinearSegmentedColormap, LogNorm
 import numpy as np
 from PIL import Image
 
-from plot_typography import apply
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+try:
+    from plot_typography import apply
+finally:
+    sys.path.pop(0)
 
 if not __debug__:
     raise RuntimeError("Plots require enabled quality checks. Do not use python -O.")
