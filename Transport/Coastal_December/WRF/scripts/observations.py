@@ -7,7 +7,10 @@ import sys
 
 
 def fetch(project, dest):
-    sys.path.insert(0, str(project / "Climatology"))
+    adapter = project / "Climatology"
+    if (adapter / "scripts/acquire.py").is_file():
+        adapter = adapter / "scripts"
+    sys.path.insert(0, str(adapter))
     from acquire import extract
 
     dest.mkdir(parents=True, exist_ok=True)

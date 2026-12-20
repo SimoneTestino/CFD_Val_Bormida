@@ -7,12 +7,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 import numpy as np
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-try:
-    from acquire import CACHE, HERE, STATIONS
-finally:
-    sys.path.pop(0)
+from acquire import CACHE, HERE, STATIONS
 from pyproj import Proj, Transformer
 from summarise import parse, read_meta
 

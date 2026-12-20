@@ -21,7 +21,7 @@ from matplotlib.colors import LinearSegmentedColormap, Normalize
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 try:
-    from Refinement.plot_typography import apply
+    from Refinement.scripts.plot_typography import apply
 finally:
     sys.path.pop(0)
 

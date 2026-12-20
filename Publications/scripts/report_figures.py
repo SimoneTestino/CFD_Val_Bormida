@@ -26,7 +26,7 @@ import rasterio
 
 HERE = Path(__file__).resolve().parents[1]
 LAB = HERE.parent
-sys.path.insert(0, str(LAB / "Climatology/Monthly_Regimes/Refinement"))
+sys.path.insert(0, str(LAB / "Climatology/Monthly_Regimes/Refinement/scripts"))
 from plot_typography import apply
 
 OUT = HERE / "figures/report"

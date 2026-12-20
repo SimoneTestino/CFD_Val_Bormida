@@ -18,7 +18,7 @@ Use the [backend Python environment](../../../../README.md), including NumPy, Sh
 
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/omirl-cache"
-python ../../../acquire.py --from-year 2021 --to-year 2025
+python ../../../scripts/acquire.py --from-year 2021 --to-year 2025
 python ../../../scripts/extra_sources.py
 python scripts/evaluate.py "$BORMIDA_HISTORY_CACHE" comparison.json
 python scripts/figure.py comparison.json figures

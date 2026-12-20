@@ -13,7 +13,7 @@ from urllib.request import urlopen
 
 import certifi
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[1]
 CACHE = Path(os.environ.get("BORMIDA_HISTORY_CACHE", HERE / "cache"))
 CTX = ssl.create_default_context(cafile=certifi.where())
 ENDPOINT = "https://ambientepub.regione.liguria.it/SiraQualMeteo/script/"

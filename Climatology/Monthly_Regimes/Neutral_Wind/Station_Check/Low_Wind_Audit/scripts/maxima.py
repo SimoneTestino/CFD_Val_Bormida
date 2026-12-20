@@ -27,7 +27,10 @@ BANDS = ((0, .5), (.5, 1), (1, 2), (2, 4), (4, 8), (8, math.inf))
 
 def capture(directory):
     # Reuse the same regional form and request helper as the climatology workflow.
-    parent = next(p for p in HERE.parents if (p / 'acquire.py').is_file())
+    parent = next(
+        folder for root in HERE.parents for folder in (root / 'scripts', root)
+        if (folder / 'acquire.py').is_file()
+    )
     sys.path.insert(0, str(parent))
     from acquire import STATIONS, get
     directory.mkdir(exist_ok=True, parents=True)

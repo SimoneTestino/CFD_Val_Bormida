@@ -144,7 +144,7 @@ From this directory the native scorecard runs with Python 3. The December test a
 python3 scripts/wind_skill.py ../../assets/index.json data/bergalli-native-fields.json /tmp/wind-skill.json
 python3 -m unittest discover -s scripts -p test_wind_skill.py
 mkdir -p /tmp/bormida-december-observations
-PYTHONPATH=../../../.. python3 - <<'PY'
+PYTHONPATH=../../../../scripts python3 - <<'PY'
 import json
 from pathlib import Path
 from acquire import STATIONS, extract
@@ -163,7 +163,7 @@ Run the following commands **from this directory** using Python 3.10+ and the pr
 ```sh
 export BORMIDA_HISTORY_CACHE="$HOME/.cache/val-bormida/omirl_hourly_wind"
 AUDIT_CACHE="$HOME/.cache/val-bormida/low-wind"
-python3 ../../../../acquire.py --from-year 2021 --to-year 2025
+python3 ../../../../scripts/acquire.py --from-year 2021 --to-year 2025
 python3 ../../../../scripts/extra_sources.py
 python3 ../Station_Transfer/scripts/capture.py "$BORMIDA_HISTORY_CACHE"
 python3 scripts/neighbors.py "$BORMIDA_HISTORY_CACHE" "$AUDIT_CACHE/low_wind_neighbors" --acquire

@@ -1,7 +1,7 @@
 """Cross-check the coverage of the three most frequent wind classes at Dego–Girini.
 
 Acquire the five public OMIRL wind CSVs and their checksums using
-BORMIDA_HISTORY_CACHE=cache python ../acquire.py --station ME00338 --from-year 2021 --to-year 2025
+BORMIDA_HISTORY_CACHE=cache python ../scripts/acquire.py --station ME00338 --from-year 2021 --to-year 2025
 from Monthly_Regimes, then run:
 python scripts/leave_one_year_out.py --cache cache --output coverage.json
 No temperature, concentration, second-station observations or dispersion outputs enter this check.

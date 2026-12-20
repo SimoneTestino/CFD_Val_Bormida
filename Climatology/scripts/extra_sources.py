@@ -4,13 +4,7 @@ import json
 from pathlib import Path
 from urllib.request import urlopen
 
-import sys
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-try:
-    from acquire import CACHE, CTX, STATIONS, extract
-finally:
-    sys.path.pop(0)
+from acquire import CACHE, CTX, STATIONS, extract
 
 CACHE.mkdir(parents=True, exist_ok=True)
 sources = {

@@ -16,7 +16,7 @@ sys.path.insert(0, str(LAB / "Thermal/scripts"))
 for typography in (
     LAB / "Publications/scripts",
     LAB / "Publications",
-    LAB / "Climatology/Monthly_Regimes/Refinement",
+    LAB / "Climatology/Monthly_Regimes/Refinement/scripts",
 ):
     if (typography / "plot_typography.py").is_file():
         sys.path.insert(0, str(typography))

@@ -8,7 +8,7 @@ Install the dependencies in the research backend and Shapely for the parent wind
 
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/../cache"
-python ../acquire.py --from-year 2021 --to-year 2025
+python ../scripts/acquire.py --from-year 2021 --to-year 2025
 python scripts/acquire_weather.py "$BORMIDA_HISTORY_CACHE"
 python scripts/regimes.py "$BORMIDA_HISTORY_CACHE" replay.json
 python scripts/verify.py --table replay.json --cache "$BORMIDA_HISTORY_CACHE"
@@ -25,7 +25,7 @@ From this directory, install the [geographical dependencies](../../Geography/req
 
 ```sh
 export BORMIDA_HISTORY_CACHE="$PWD/../cache"
-python ../acquire.py --from-year 2021 --to-year 2025
+python ../scripts/acquire.py --from-year 2021 --to-year 2025
 python scripts/wind_rose.py --archive "$BORMIDA_HISTORY_CACHE" --out replay-rose.json --check
 cmp replay-rose.json wind-rose.json
 ```

@@ -7,7 +7,7 @@ Dego–Girini (ME00338, ground elevation 450 m) lies inside the selected Bormida
 Install the [geographic dependencies](../Geography/requirements.txt). From the root of this backend:
 
 ```sh
-python3 Climatology/acquire.py
+python3 Climatology/scripts/acquire.py
 python3 Climatology/scripts/extra_sources.py
 python3 Climatology/scripts/summarise.py
 python3 Climatology/scripts/verify.py --historical

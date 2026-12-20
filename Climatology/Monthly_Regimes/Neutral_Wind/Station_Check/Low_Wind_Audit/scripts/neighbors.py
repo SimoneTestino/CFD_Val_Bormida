@@ -20,7 +20,10 @@ from urllib.request import urlopen
 from raw_audit import read_export
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parents[4]))
+adapter = HERE.parents[4]
+if (adapter / "scripts/acquire.py").is_file():
+    adapter = adapter / "scripts"
+sys.path.insert(0, str(adapter))
 from acquire import extract
 
 YEARS = (2023, 2024, 2025)

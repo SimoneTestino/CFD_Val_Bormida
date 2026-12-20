@@ -124,7 +124,7 @@ def evaluate(snapshot, observed_dir, read_export):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("climatology", type=Path, help="directory containing the OMIRL acquire.py adapter")
+    p.add_argument("climatology", type=Path, help="Climatology root or directory containing the OMIRL acquire.py adapter")
     p.add_argument("audit", type=Path, help="directory containing raw_audit.py")
     p.add_argument("observed", type=Path)
     p.add_argument("snapshot", type=Path)
@@ -132,7 +132,10 @@ if __name__ == "__main__":
     p.add_argument("--fetch-observed", action="store_true")
     p.add_argument("--fetch-icon", action="store_true")
     args = p.parse_args()
-    sys.path[:0] = [str(args.audit.resolve()), str(args.climatology.resolve())]
+    adapter = args.climatology.resolve()
+    if (adapter / "scripts/acquire.py").is_file():
+        adapter = adapter / "scripts"
+    sys.path[:0] = [str(args.audit.resolve()), str(adapter)]
     from raw_audit import read_export
     if args.fetch_observed:
         from acquire import extract

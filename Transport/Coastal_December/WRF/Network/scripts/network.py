@@ -22,7 +22,8 @@ if (HERE.parents[2] / "wind/climatology").is_dir():
 else:
     CLIMATE = HERE.parents[3] / "Climatology"
     AUDIT = CLIMATE / "Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts"
-sys.path[:0] = [str(CLIMATE), str(AUDIT)]
+ADAPTER = CLIMATE / "scripts" if (CLIMATE / "scripts/acquire.py").is_file() else CLIMATE
+sys.path[:0] = [str(ADAPTER), str(AUDIT)]
 import acquire
 from raw_audit import read_export
 

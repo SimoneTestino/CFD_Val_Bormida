@@ -106,7 +106,7 @@ From the CFD_Val_Bormida project root, reproduce this monthly check independentl
 ```sh
 WRF=Transport/Coastal_December/WRF
 PARSER=Climatology/Monthly_Regimes/Neutral_Wind/Station_Check/Low_Wind_Audit/scripts
-python "$WRF/scripts/november_icon.py" Climatology "$PARSER" "$WORK/nov-observed" \
+python "$WRF/scripts/november_icon.py" Climatology/scripts "$PARSER" "$WORK/nov-observed" \
   "$WRF/data/icon-november-input.json" "$WORK/icon-november-check.json" --fetch-observed
 cmp "$WORK/icon-november-check.json" "$WRF/data/icon-november-check.json"
 ```
