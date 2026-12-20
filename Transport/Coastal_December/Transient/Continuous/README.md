@@ -53,7 +53,20 @@ The release is a reference stack of 60 m, with a temperature of 140 °C at the o
 | ICON-2I with history | Ferrania | 73 | 70 | 1 |
 | ICON-2I with history | Cengio | 4 | 136 | 4 |
 
-The two complete histories differ in **both** advection and the stack transfer. Their subtraction does not isolate a single physical cause.
+## What reverses the order at Mazzucca?
+
+The wind determines both transport across the valley and where the hot plume enters the terrain calculation. We ran four additional six-day histories, interchanging these two inputs while retaining the same stack, emitted mass, grid and mixing coefficients. The [experiment design](CROSS.md) specifies how we verify every transfer. Each cell below gives the Ferrania contribution minus the Cengio contribution over the final 96 hours, in µg/m³ for a continuous 1 g/s release at either site.
+
+| Transport field | Release distribution | Mazzucca | Bragno | Villa Sanguinetti |
+| --- | --- | ---: | ---: | ---: |
+| Regional | Regional | −0.00901 | +0.01512 | +0.02517 |
+| Regional | Local history | +0.02192 | +0.03270 | +0.02195 |
+| Local history | Regional | −0.06376 | +0.05652 | +0.03430 |
+| Local history | Local history | +0.01956 | +0.06771 | +0.03297 |
+
+At Mazzucca, switching the release distribution reverses the ordering under **either** transport field. Changing the transport alone keeps the ordering for either fixed release. The other two stations retain a positive difference for all four combinations. These signs also hold for the means over nine cells. The crossed pairs diagnose the calculation. Only the two original pairs use consistent weather inputs.
+
+The [numeric record](data/crossed.json) includes the four conditional differences, interaction and separate contributions of both sites. For example, with regional transport, changing the release reduces the Cengio value at Mazzucca from 0.03996 to 0.00407. It reduces the Ferrania value from 0.03096 to 0.02599. A high-resolution observation of the plume's height and spread near Cengio would help distinguish the alternatives. No operating site is assumed to exist there.
 
 ## A mass comparison with the measured air
 
@@ -68,6 +81,7 @@ Run from this directory using the parent project's Python environment with NumPy
 ```sh
 project=$(cd ../../../.. && pwd)
 python scripts/assess.py
+python scripts/crossing.py
 python scripts/same_hours.py "$project"
 ```
 
@@ -79,6 +93,7 @@ python scripts/window.py "$project" "$cache"
 python scripts/atmosphere_flow.py "$project" "$cache" "$stage" "$NATIVE" "$mixing" "$work"
 python scripts/handoff.py "$project" "$cache" "$CONDITIONED" "$work"
 python scripts/evolve.py "$project" "$NATIVE" "$CONDITIONED" "$work"
+python scripts/evolve.py "$project" "$NATIVE" "$CONDITIONED" "$work" --cases crossed
 python scripts/wind_check.py "$project" "$cache" "$stage" "$NATIVE" "$mixing" "$work"
 python scripts/support.py "$project" "$cache" "$stage" "$NATIVE" "$mixing" "$work"
 ```
